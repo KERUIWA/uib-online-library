@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T02:07:03Z",
+  "updatedAt": "2026-11-29T04:53:16Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1067,8 +1067,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-11-27T11:43:31Z",
-      "lastSuccess": "2026-11-27T11:43:31Z",
+      "checkedAt": "2026-11-29T04:53:16Z",
+      "lastSuccess": "2026-11-29T04:53:16Z",
       "error": null,
       "data": [
         {
@@ -1315,6 +1315,15 @@
           "type": "event"
         },
         {
+          "id": "47597060",
+          "title": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (II)",
+          "description": "\"Let's go. It's time to make our voices heard, and rewrite the future of the cosmos.\"",
+          "created_at": 1795924805,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/8cdf1dfe4a3b1ea1ae6717551a43e159_7921455269177310086.jpg",
+          "url": "https://www.hoyolab.com/article/47597060",
+          "type": "info"
+        },
+        {
           "id": "47576352",
           "title": "New Honkai: Star Rail Merchandise Available on Amazon!",
           "description": "This release, we're bringing major new drops, headlined by the Phainon Elite Gaming Controller With Haptic Feedback and the Cyrene Ripples of Past Reverie Mechanical Keyboard! The controller's right side is engraved with an image of Phainon and comes equipped with the Self-Developed Force-Adjustable Alloy Joystick 3.0 and multiple smart interactive modes to unlock! The keyboard features an exclusive Cyrene-themed color palette, complete with a uniquely stunning heart-shaped lighting design~ We are also rolling out the Gift+ Series Sunday Figure 1/8 Figure Star Rail LIVE Ver. and the Hyacine 1/8 Figure. Sunday is dressed in a black tailcoat, his halo gleaming with a metal luster as he strikes an incredibly elegant pose with raised hands. Hyacine looks lively and energetic with a bright smile, her skirt fluttering lightly with her stride. In addition, the all-new POTEPOTTE-R Series Sitting Epoxy Figures are now available. Their adorable tilted heads are guaranteed to soothe your heart! And there's more: a lineup of Cyrene-themed Impression Series accessories, including a ring set, a mechanical watch, a shoulder bag, and more~",
@@ -1438,15 +1447,6 @@
           "created_at": 1794453124,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/10/4e037077d672a368bd0f35675ce8485c_4946691285270170982.png",
           "url": "https://www.hoyolab.com/article/47413033",
-          "type": "info"
-        },
-        {
-          "id": "47412533",
-          "title": "Razer | Honkai: Star Rail Collaboration Collection Is Officially Live",
-          "description": "Ctrl + Alt + Win. Control, alter, and win the battle! Inspired by Silver Wolf Lv.999's meta-breaking spirit, the Razer | Honkai: Star Rail collaboration collection is now for sale. The gaming chair, keyboard, mouse, and headset are now available to help Trailblazers level up their combat gear and break the established rules.",
-          "created_at": 1794448804,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/11/6faa50394eedf24ddd385d7533e54409_7697111409745255445.png",
-          "url": "https://www.hoyolab.com/article/47412533",
           "type": "info"
         }
       ]
