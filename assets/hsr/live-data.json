@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:53:26Z",
+  "updatedAt": "2026-12-01T05:57:38Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1002,10 +1002,19 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-11-29T04:53:16Z",
-      "lastSuccess": "2026-11-29T04:53:16Z",
+      "checkedAt": "2026-12-01T05:57:38Z",
+      "lastSuccess": "2026-12-01T05:57:38Z",
       "error": null,
       "data": [
+        {
+          "id": "47618004",
+          "title": "Version 4.7 Event Warp: Phase II",
+          "description": "Hello, Trailblazers: The drop rates for the limited 5-star character Aeon ★ Aha (Elation: Quantum) and the limited 5-star Light Cone \"Upon the First Echo of 'Aha' (Elation)\" will be boosted for a limited time. The drop rates for the 4-star characters Asta (Harmony: Fire), Lynx (Abundance: Quantum), and Yukong (Harmony: Imaginary), as well as the 4-star Light Cones \"Trend of the Universal Market (Preservation),\" \"Geniuses' Repose (Erudition),\" and \"Shadowed by Night (The Hunt)\" will be boosted for a limited time. The Warp period is from after the Version 4.7 update on 2026/11/11 – 2026/12/22 15:00 (server time). The limited 5-star characters Acheron (Nihility: Lightning), Dan Heng • Imbibitor Lunae (Destruction: Imaginary), and Jing Yuan (Erudition: Lightning), and the limited 5-star Light Cones \"Along the Passing Shore (Nihility),\" \"Brighter Than the Sun (Destruction),\" and \"Before Dawn (Erudition)\" will return. The Warp period is from 2026/12/02 12:00 – 2026/12/22 15:00 (server time).",
+          "created_at": 1796097605,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/991dadd2cc3eadfd9828ae1d95fcf76a_404950008279523553.png",
+          "url": "https://www.hoyolab.com/article/47618004",
+          "type": "notice"
+        },
         {
           "id": "47526861",
           "title": "Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time",
@@ -1130,15 +1139,6 @@
           "created_at": 1792476008,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/16/c4ad4cf76730b8e15324610efd9c22c3_8253529473331117229.png",
           "url": "https://www.hoyolab.com/article/47142215",
-          "type": "notice"
-        },
-        {
-          "id": "47043223",
-          "title": "Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time",
-          "description": "▌Event Period 2026/10/12 04:00 - 2026/10/25 03:59 (server time) ▌Participation Requirement Unlock Planar Ornament ▌Event Details During the Planar Fissure event, receive double rewards when obtaining Immersion Rewards or performing Ornament Extraction in the Simulated Universe. You will get additional rewards on top of default drops after consuming an event double reward opportunity and Immersifiers (or Trailblaze Power). During the event, the number of double reward opportunities is limited and can be viewed in the Planar Fissure event page. The double reward count will not reset during the event. Be sure to schedule your time for this challenge accordingly, Trailblazers.",
-          "created_at": 1791687603,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/08/445eff9915166d9bcdbd60b279933ff8_739955734522521317.png",
-          "url": "https://www.hoyolab.com/article/47043223",
           "type": "notice"
         },
         {
