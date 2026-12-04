@@ -1,15 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T11:59:45Z",
+  "updatedAt": "2026-12-04T03:31:19Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-02T11:59:41Z",
-      "lastSuccess": "2026-12-02T11:59:41Z",
+      "checkedAt": "2026-12-04T03:31:17Z",
+      "lastSuccess": "2026-12-04T03:31:17Z",
       "error": null,
       "data": {
         "events": [
+          {
+            "id": 290,
+            "name": "Planar Fissure",
+            "description": "During the event, successfully challenge Simulated Universe or Divergent Universe to earn double Planar Ornaments rewards.",
+            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest?cb=20260726044453",
+            "type_name": "ActivityTypeDouble",
+            "start_time": 1795402800,
+            "end_time": 1796612399,
+            "rewards": [],
+            "special_reward": null
+          },
           {
             "id": 293,
             "name": "Aha Reckons You Need This",
@@ -99,17 +110,6 @@
                 "amount": 0
               }
             ],
-            "special_reward": null
-          },
-          {
-            "id": 290,
-            "name": "Planar Fissure",
-            "description": "During the event, successfully challenge Simulated Universe or Divergent Universe to earn double Planar Ornaments rewards.",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest?cb=20260726044453",
-            "type_name": "ActivityTypeDouble",
-            "start_time": 1795402800,
-            "end_time": 1796612399,
-            "rewards": [],
             "special_reward": null
           },
           {
