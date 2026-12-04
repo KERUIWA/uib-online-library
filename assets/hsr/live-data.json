@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:31:19Z",
+  "updatedAt": "2026-12-04T04:58:30Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -892,10 +892,19 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-01T05:57:38Z",
-      "lastSuccess": "2026-12-01T05:57:38Z",
+      "checkedAt": "2026-12-04T04:58:30Z",
+      "lastSuccess": "2026-12-04T04:58:30Z",
       "error": null,
       "data": [
+        {
+          "id": "47654715",
+          "title": "About Certain In-Game Error Fixes",
+          "description": "Dear Trailblazers, The following issues have been encountered due to PlayStation® service error. The relevant team is now investigating the cause of the problems and working urgently to fix it. Abnormal game store display \"Nameless Honor\" interface display abnormal This problem has been fixed. We sincerely apologize for any inconvenience caused. Thank you for your understanding and support.",
+          "created_at": 1796355092,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/04/ef61c5823fab52ed7e4495af7aa90f89_3759667044510806122.png",
+          "url": "https://www.hoyolab.com/article/47654715",
+          "type": "notice"
+        },
         {
           "id": "47618004",
           "title": "Version 4.7 Event Warp: Phase II",
@@ -1020,15 +1029,6 @@
           "created_at": 1793242806,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/27/997c5b2d0a629cabbdfc5b31a9f3b489_2045029242702547151.png",
           "url": "https://www.hoyolab.com/article/47238004",
-          "type": "notice"
-        },
-        {
-          "id": "47142215",
-          "title": "Version 4.6 Event Warp: Phase II",
-          "description": "Hello, Trailblazers! The drop rates for the limited 5-star character Pearl (Elation: Ice) and the limited 5-star Light Cone \"Colors for Tomorrow (Elation)\" will be boosted for a limited time. The drop rates for the 4-star characters Qingque (Erudition: Quantum), Xueyi (Destruction: Quantum), and Misha (Destruction: Ice), as well as the 4-star Light Cones \"Post-Op Conversation (Abundance),\" \"Planetary Rendezvous (Harmony),\" and \"Boundless Choreo (Nihility)\" will be boosted for a limited time. The Warp period is from after the Version 4.6 update on 2026/09/28 – 2026/11/10 15:00 (server time). The limited 5-star character Mortenax Blade (Nihility: Fire) and the limited 5-star Light Cone \"Reforged in Hellfire (Nihility)\" will return. The Warp period is from 2026/10/21 12:00 – 2026/11/10 15:00 (server time). ▌\"An Ocean in a Pearl\" and \"Brilliant Fixation: Colors for Tomorrow\" Event Warps",
-          "created_at": 1792476008,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/16/c4ad4cf76730b8e15324610efd9c22c3_8253529473331117229.png",
-          "url": "https://www.hoyolab.com/article/47142215",
           "type": "notice"
         },
         {
