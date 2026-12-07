@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T05:00:33Z",
+  "updatedAt": "2026-12-07T10:58:17Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -881,8 +881,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-07T05:00:33Z",
-      "lastSuccess": "2026-12-07T05:00:33Z",
+      "checkedAt": "2026-12-07T10:58:17Z",
+      "lastSuccess": "2026-12-07T10:58:17Z",
       "error": null,
       "data": [
         {
@@ -1129,6 +1129,15 @@
           "type": "event"
         },
         {
+          "id": "47713469",
+          "title": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
+          "description": "🕙 2026/12/11 19:30 (UTC+8) The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program will release on 2026/12/11 19:30 (UTC+8). \"The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival...\" This program includes special collaboration content and news from another cosmos. Don't forget to tune in~ Follow our official channels to keep up with news on the latest version! YouTube:",
+          "created_at": 1796637603,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/65ed90282e63851c0e85b2a2287a950f_4079451476279926327.jpg",
+          "url": "https://www.hoyolab.com/article/47713469",
+          "type": "info"
+        },
+        {
           "id": "47710157",
           "title": "Terra Innominata | At the end of all things, the stars give their answer.",
           "description": "The shifting sands of Finality flow through the fissures of the universe, carrying a signal from another cosmos. On the dark side of the subspace gate lies the end of all things, and a starry world that beckons the Trailblaze. ———————— On December 11, a new course will emerge from the other side. The Version 5.0 character preview segment will be released on December 12.",
@@ -1252,15 +1261,6 @@
           "created_at": 1794463203,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/a8ce1ae3bb1165e3ec564bfedaad0477_6329317609923181587.jpg",
           "url": "https://www.hoyolab.com/article/47414506",
-          "type": "info"
-        },
-        {
-          "id": "47413467",
-          "title": "Honkai: Star Rail EP: Ex Nihilo",
-          "description": "Upon the first echo of \"Aha,\" the Elation shall be born anew. Let's dance on the edge of illusion and reality! Tonight, a miracle will be created by all! \"Ex Nihilo\" Lyricist: 温菁 Jing.W (HOYO-MiX)/Ruby Qu Composer: 温菁 Jing.W (HOYO-MiX) Arranger: 温菁 Jing.W (HOYO-MiX)/张迦南 Duke.Killers (HOYO-MiX) Producer: 宫奇Gon (HOYO-MiX)/温菁 Jing.W (HOYO-MiX) Vocal Artist: MIREI Music Copyist: 刘乃齐 Ruri (HOYO-MiX)/吴泽熙 Jersey Wu (HOYO-MiX) Backing Vocal: MIREI Electric Guitar: 李力, 葛金桥 Electric Bass: 努而德科 Drum Set: 李佩莹 Strings Quartet: 刘星弦乐团 Violin: 刘星, 刘沁妤 Viola: 王璐 Cello: 王俊凯 Trumpet: 胡丹峰 Saxophone: 李世海 Trombone: 曹侃 Vocal Recording Studio: prime sound studio form Drum Set Recording Studio: Cashmere Studios Strings Recording Studio: Yihe Studio Winds Recording Studio: Soundhub Studios Vocal Recording Engineer: Kohei Hatakeyama (prime sound studio form) Drum Set Recording Engineer: 沈锦天 @Cashmere Studios Strings Recording Engineer: 木木Lnnter @Yihe Studio Winds Recording Engineer: 吴身宝 @Soundhub Studios/唐一展 @Soundhub Studios Mixing Engineer：宫奇Gon (HOYO-MiX) Mastering Engineer：宫奇Gon (HOYO-MiX) Produced by：HOYO-MiX",
-          "created_at": 1794456004,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/3289730c7eebc25852d516f1970a6a6f_552201882796181795.jpg",
-          "url": "https://www.hoyolab.com/article/47413467",
           "type": "info"
         }
       ]
