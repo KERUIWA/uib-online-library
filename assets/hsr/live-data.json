@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:52:34Z",
+  "updatedAt": "2026-12-07T16:50:01Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -881,8 +881,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-07T15:52:34Z",
-      "lastSuccess": "2026-12-07T15:52:34Z",
+      "checkedAt": "2026-12-07T16:50:01Z",
+      "lastSuccess": "2026-12-07T16:50:01Z",
       "error": null,
       "data": [
         {
@@ -1034,7 +1034,7 @@
           "title": "Planarcadia Nine-Grid Recollection: Connect Grids to Form A Line, Relive Memories to Win Stellar Jades",
           "description": "The Express bound for Planarcadia is reaching its final destination. Did this journey leave you with any unforgettable moments? Now, use a \"Story Recollection Nine-Squared Grid\" to fit your Planarcadia story into the squares! Select at least 3 squares, paste in-game screenshots of the corresponding themes, and connect the filled squares to form a line (horizontal, vertical, or diagonal). Then, post a screenshot of your completed nine-squared grid in the comments section for a chance to win Stellar Jade rewards! Event Period",
           "created_at": 1794456607,
-          "banner": null,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/11/adf2eac066979da0d5be59cd6e068f73_1247349091332822533.png",
           "url": "https://www.hoyolab.com/article/47413545",
           "type": "event"
         },
