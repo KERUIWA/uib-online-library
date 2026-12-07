@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T03:53:07Z",
+  "updatedAt": "2026-12-07T05:00:33Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -881,8 +881,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-04T04:58:30Z",
-      "lastSuccess": "2026-12-04T04:58:30Z",
+      "checkedAt": "2026-12-07T05:00:33Z",
+      "lastSuccess": "2026-12-07T05:00:33Z",
       "error": null,
       "data": [
         {
@@ -1129,6 +1129,15 @@
           "type": "event"
         },
         {
+          "id": "47710157",
+          "title": "Terra Innominata | At the end of all things, the stars give their answer.",
+          "description": "The shifting sands of Finality flow through the fissures of the universe, carrying a signal from another cosmos. On the dark side of the subspace gate lies the end of all things, and a starry world that beckons the Trailblaze. ———————— On December 11, a new course will emerge from the other side. The Version 5.0 character preview segment will be released on December 12.",
+          "created_at": 1796616006,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/d8ac4b492cfefcec5c2dd0b3ca1037df_7555571944902497231.jpg",
+          "url": "https://www.hoyolab.com/article/47710157",
+          "type": "info"
+        },
+        {
           "id": "47597060",
           "title": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (II)",
           "description": "\"Let's go. It's time to make our voices heard, and rewrite the future of the cosmos.\"",
@@ -1252,15 +1261,6 @@
           "created_at": 1794456004,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/3289730c7eebc25852d516f1970a6a6f_552201882796181795.jpg",
           "url": "https://www.hoyolab.com/article/47413467",
-          "type": "info"
-        },
-        {
-          "id": "47413033",
-          "title": "Version 5.5 | Who Else Remains Beyond the Story",
-          "description": "Amphoreus, continuing the Trailblaze... Then, people walk from yesterday towards tomorrow.",
-          "created_at": 1794453124,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/10/4e037077d672a368bd0f35675ce8485c_4946691285270170982.png",
-          "url": "https://www.hoyolab.com/article/47413033",
           "type": "info"
         }
       ]
