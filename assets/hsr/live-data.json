@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T20:40:29Z",
+  "updatedAt": "2026-12-09T16:28:06Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -881,8 +881,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-08T20:40:29Z",
-      "lastSuccess": "2026-12-08T20:40:29Z",
+      "checkedAt": "2026-12-09T16:28:06Z",
+      "lastSuccess": "2026-12-09T16:28:06Z",
       "error": null,
       "data": [
         {
@@ -1223,7 +1223,7 @@
           "title": "Destiny's Magic",
           "description": "A deck of magic cards that foretell destiny. You're welcome to think of them as a friend's blessing: a wish that joy will always accompany you on the long journey ahead.",
           "created_at": 1794542409,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/b7cfae5b9186630858f7ce9c59b642f0_1643620569699003821.jpg",
+          "banner": null,
           "url": "https://www.hoyolab.com/article/47424980",
           "type": "info"
         },
@@ -1232,7 +1232,7 @@
           "title": "Powerful Enemy Dossifur | Divine Skull of Indulgence",
           "description": "You're asking where the Paraprince went? Huh? You sent Paraprince to fight the Voracity? For real!? Hehe, for this issue, let's have the former president of Furbobo Weekly, the Aeon of Elation (aka me), take the stage!",
           "created_at": 1794538808,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/e25f1ff58801a3c6a5233652741eaa20_4297805326964139928.jpg",
+          "banner": null,
           "url": "https://www.hoyolab.com/article/47424584",
           "type": "info"
         },
