@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T03:28:30Z",
+  "updatedAt": "2026-12-10T05:29:36Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -881,10 +881,19 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-10T03:28:30Z",
-      "lastSuccess": "2026-12-10T03:28:30Z",
+      "checkedAt": "2026-12-10T05:29:36Z",
+      "lastSuccess": "2026-12-10T05:29:36Z",
       "error": null,
       "data": [
+        {
+          "id": "47743977",
+          "title": "Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time",
+          "description": "▌Event Period 2026/12/11 04:00 (server time) - 2026/12/23 03:59 (UTC+8) ▌Participation Requirement Unlock Cavern of Corrosion: Path of Drifting ▌Event Details During the Realm of the Strange event, get double rewards when you challenge and beat Cavern of Corrosion.",
+          "created_at": 1796875206,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/a49d2403b3070c20a0ef7272ae4fa5b5_179144323964811515.png",
+          "url": "https://www.hoyolab.com/article/47743977",
+          "type": "notice"
+        },
         {
           "id": "47654715",
           "title": "About Certain In-Game Error Fixes",
@@ -1012,15 +1021,6 @@
           "type": "notice"
         },
         {
-          "id": "47238004",
-          "title": "Garden of Plenty Event: Calyx Drop Rate Doubled for a Limited Time",
-          "description": "▌Event Period 2026/10/30 04:00 (server time) - 2026/11/11 03:59 (UTC+8) ▌Participation Requirement Complete the Adventure Mission \"Calyx (Golden): Bud of Memories\" ▌Event Details During the Garden of Plenty event, beat Calyx (Golden) and Calyx (Crimson) challenges to receive double rewards. You will get an additional set of rewards on top of default drops after consuming an event double reward opportunity and Trailblaze Power. During the event, the number of double reward opportunities is limited. The limit and remaining attempts can be viewed in the Garden of Plenty event stage page. The double reward count will not reset during the event. Be sure to schedule your time for this challenge accordingly, Trailblazers.",
-          "created_at": 1793242806,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/27/997c5b2d0a629cabbdfc5b31a9f3b489_2045029242702547151.png",
-          "url": "https://www.hoyolab.com/article/47238004",
-          "type": "notice"
-        },
-        {
           "id": "47580005",
           "title": "Honkai: Star Rail HoYoFair 2026 Special Fan Art Program \"Red Velvet Friday\"",
           "description": "Remember that indescribable feeling you get when the lights begin to dim? Somehow, you feel good in a place like this. Red Velvet Market, we see the goods in you. Program List The \"Red Velvet Friday\" HoYoFair Impression Trailer is currently available",
@@ -1124,7 +1124,7 @@
           "title": "Depart Anew When the Phantasmoon is Full | Share Screenshots to Win Stellar Jades and Gift Cards",
           "description": "The villain character comes charging in, yelling stuff about sacrifice and destruction! Hehe, good thing Himeko fulfilled her promise with a certain \"someone\" under the full Phantasmoon, obtained the strength of the giant robot \"Starblazer,\" and came out on top with the Express Crew. Navigator Himeko will continue to lead the Express Crew forward. I bet the Trailblazer and Himeko have a ton of stories to tell too, right? Follow the instructions in this post to share your \"story\" with Himeko, and the Express Crew will randomly select 195 Trailblazers to receive Stellar Jades and gift card rewards. ※ Reviews or posts with screenshots are more likely to be picked by the Express Crew! ▌ Event Duration",
           "created_at": 1784106006,
-          "banner": null,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/07/13/458da72b7faeb48f720f9099aa6f9a5a_6878259505548510034.jpg",
           "url": "https://www.hoyolab.com/article/45858065",
           "type": "event"
         },
