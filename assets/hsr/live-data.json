@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T05:29:36Z",
+  "updatedAt": "2026-12-11T07:50:59Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-07T03:53:03Z",
-      "lastSuccess": "2026-12-07T03:53:03Z",
+      "checkedAt": "2026-12-11T07:50:56Z",
+      "lastSuccess": "2026-12-11T07:50:56Z",
       "error": null,
       "data": {
         "events": [
@@ -99,6 +99,17 @@
                 "amount": 0
               }
             ],
+            "special_reward": null
+          },
+          {
+            "id": 289,
+            "name": "Realm of the Strange",
+            "description": "During the event, successfully challenge Caverns of Corrosion to earn double rewards.",
+            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest?cb=20260726044507",
+            "type_name": "ActivityTypeDouble",
+            "start_time": 1796958000,
+            "end_time": 1797969599,
+            "rewards": [],
             "special_reward": null
           },
           {
@@ -277,17 +288,6 @@
                 "amount": 0
               }
             ],
-            "special_reward": null
-          },
-          {
-            "id": 289,
-            "name": "Realm of the Strange",
-            "description": "During the event, successfully challenge Caverns of Corrosion to earn double rewards.",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest?cb=20260726044507",
-            "type_name": "ActivityTypeDouble",
-            "start_time": 1796958000,
-            "end_time": 1797969599,
-            "rewards": [],
             "special_reward": null
           }
         ],
@@ -485,6 +485,71 @@
         ],
         "challenges": [
           {
+            "id": 1036,
+            "name": "Survival of the Fittest",
+            "type_name": "ChallengeTypeChasm",
+            "start_time": 1793588400,
+            "end_time": 1797217200,
+            "rewards": [
+              {
+                "id": 1,
+                "name": "Stellar Jade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+                "rarity": "5",
+                "amount": 900
+              },
+              {
+                "id": 262,
+                "name": "Jade Feather",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+                "rarity": "5",
+                "amount": 600
+              },
+              {
+                "id": 213,
+                "name": "Traveler's Guide",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 223,
+                "name": "Refined Aether",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+                "rarity": "4",
+                "amount": 12
+              },
+              {
+                "id": 233,
+                "name": "Lost Crystal",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 261,
+                "name": "Lucent Afterglow",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+                "rarity": "4",
+                "amount": 96
+              },
+              {
+                "id": 2,
+                "name": "Credit",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+                "rarity": "3",
+                "amount": 360000
+              }
+            ],
+            "special_reward": {
+              "id": 1,
+              "name": "Stellar Jade",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+              "rarity": "5",
+              "amount": 900
+            }
+          },
+          {
             "id": 2028,
             "name": "Fiction Made Truth",
             "type_name": "ChallengeTypeStory",
@@ -644,71 +709,6 @@
               }
             ],
             "special_reward": null
-          },
-          {
-            "id": 1036,
-            "name": "Survival of the Fittest",
-            "type_name": "ChallengeTypeChasm",
-            "start_time": 1793588400,
-            "end_time": 1797217200,
-            "rewards": [
-              {
-                "id": 1,
-                "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-                "rarity": "5",
-                "amount": 900
-              },
-              {
-                "id": 262,
-                "name": "Jade Feather",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
-                "rarity": "5",
-                "amount": 600
-              },
-              {
-                "id": 213,
-                "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
-                "rarity": "4",
-                "amount": 24
-              },
-              {
-                "id": 223,
-                "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
-                "rarity": "4",
-                "amount": 12
-              },
-              {
-                "id": 233,
-                "name": "Lost Crystal",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
-                "rarity": "4",
-                "amount": 24
-              },
-              {
-                "id": 261,
-                "name": "Lucent Afterglow",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
-                "rarity": "4",
-                "amount": 96
-              },
-              {
-                "id": 2,
-                "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
-                "rarity": "3",
-                "amount": 360000
-              }
-            ],
-            "special_reward": {
-              "id": 1,
-              "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-              "rarity": "5",
-              "amount": 900
-            }
           },
           {
             "id": 1037,
@@ -881,8 +881,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-10T05:29:36Z",
-      "lastSuccess": "2026-12-10T05:29:36Z",
+      "checkedAt": "2026-12-11T07:50:59Z",
+      "lastSuccess": "2026-12-11T07:50:59Z",
       "error": null,
       "data": [
         {
@@ -1129,6 +1129,15 @@
           "type": "event"
         },
         {
+          "id": "47753871",
+          "title": "The Astral Express crew welcomes aboard Tifa!",
+          "description": "Honkai: Star Rail x FINAL FANTASY VII Remake Series Collaboration Will Commence in 2027 Stay tuned for more details!",
+          "created_at": 1796960404,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/300e5b9d788f8693d0126b793309dda8_592970601389047483.png",
+          "url": "https://www.hoyolab.com/article/47753871",
+          "type": "info"
+        },
+        {
           "id": "47713469",
           "title": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
           "description": "🕙 2026/12/11 19:30 (UTC+8) The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program will release on 2026/12/11 19:30 (UTC+8). \"The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival...\" This program includes special collaboration content and news from another cosmos. Don't forget to tune in~ Follow our official channels to keep up with news on the latest version! YouTube:",
@@ -1252,15 +1261,6 @@
           "created_at": 1794470402,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/12/4a4330c6cb556de6f1de5ebb024c4021_4596528723736013792.jpg",
           "url": "https://www.hoyolab.com/article/47415456",
-          "type": "info"
-        },
-        {
-          "id": "47414506",
-          "title": "Planarcadia Brand-New OST \"Let There Be Laughter (Part 3)\" Now Online",
-          "description": "Hello, Trailblazers! The Honkai: Star Rail Planarcadia OST, \"Let There Be Laughter (Part 3),\" is now officially online. The album includes 48 original tracks created by the HOYO-MiX music team for Honkai: Star Rail, including \"Ex Nihilo,\" the combat background music for the battle against the Divine Skull of Indulgence.",
-          "created_at": 1794463203,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/a8ce1ae3bb1165e3ec564bfedaad0477_6329317609923181587.jpg",
-          "url": "https://www.hoyolab.com/article/47414506",
           "type": "info"
         }
       ]
