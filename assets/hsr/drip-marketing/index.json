@@ -1,6 +1,6 @@
 {
   "source": "https://honkai-star-rail.fandom.com/wiki/Category:Drip_Marketing",
-  "updatedAt": "2026-12-11T04:49:40Z",
+  "updatedAt": "2026-12-12T18:10:19Z",
   "characters": [
     {
       "name": "Acheron",
@@ -213,6 +213,13 @@
       "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
     },
     {
+      "name": "Firefly • Afterflare",
+      "file": "character-firefly-afterflare-introduction.png",
+      "sourceFile": "File:Character Firefly • Afterflare Introduction.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/b/bb/Character_Firefly_%E2%80%A2_Afterflare_Introduction.png/revision/latest?cb=20261212040116",
+      "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
+    },
+    {
       "name": "Fu Xuan",
       "file": "character-fu-xuan-introduction.png",
       "sourceFile": "File:Character Fu Xuan Introduction.png",
@@ -252,6 +259,13 @@
       "file": "character-hanya-introduction.png",
       "sourceFile": "File:Character Hanya Introduction.png",
       "sourceUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3b/Character_Hanya_Introduction.png/revision/latest?cb=20230928045928",
+      "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
+    },
+    {
+      "name": "Hearthlorn",
+      "file": "character-hearthlorn-introduction.png",
+      "sourceFile": "File:Character Hearthlorn Introduction.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/7a/Character_Hearthlorn_Introduction.png/revision/latest?cb=20261212051121",
       "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
     },
     {
@@ -549,6 +563,13 @@
       "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
     },
     {
+      "name": "Trailblazer (F) (Finality)",
+      "file": "character-trailblazer-f-finality-introduction.png",
+      "sourceFile": "File:Character Trailblazer (F) (Finality) Introduction.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/18/Character_Trailblazer_%28F%29_%28Finality%29_Introduction.png/revision/latest?cb=20261212132046",
+      "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
+    },
+    {
       "name": "Trailblazer (F) (Remembrance)",
       "file": "character-trailblazer-f-remembrance-introduction.png",
       "sourceFile": "File:Character Trailblazer (F) (Remembrance) Introduction.png",
@@ -560,6 +581,13 @@
       "file": "character-trailblazer-m-elation-introduction.png",
       "sourceFile": "File:Character Trailblazer (M) (Elation) Introduction.png",
       "sourceUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/f4/Character_Trailblazer_%28M%29_%28Elation%29_Introduction.png/revision/latest?cb=20260312040137",
+      "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
+    },
+    {
+      "name": "Trailblazer (M) (Finality)",
+      "file": "character-trailblazer-m-finality-introduction.png",
+      "sourceFile": "File:Character Trailblazer (M) (Finality) Introduction.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/houkai-star-rail/images/0/02/Character_Trailblazer_%28M%29_%28Finality%29_Introduction.png/revision/latest?cb=20261212132144",
       "licenseNote": "Check the source file licensing; original character artwork belongs to HoYoverse."
     },
     {
