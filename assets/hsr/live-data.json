@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:56:11Z",
+  "updatedAt": "2026-12-12T15:13:37Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1136,8 +1136,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-12T00:56:11Z",
-      "lastSuccess": "2026-12-12T00:56:11Z",
+      "checkedAt": "2026-12-12T15:13:37Z",
+      "lastSuccess": "2026-12-12T15:13:37Z",
       "error": null,
       "data": [
         {
@@ -1384,6 +1384,33 @@
           "type": "event"
         },
         {
+          "id": "47767188",
+          "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
+          "description": "\"We chose our own destiny, not the other way around.\" A fateless one, a nameless land. A choice divides the path into light and shadow. Go against the river of time! The Trailblaze and the Finality are bound to converge... Will this journey lead us starward, or endward?",
+          "created_at": 1797055204,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/a03ffa1a7f4208273ba4a2810f4e307f_5291231186965182766.png",
+          "url": "https://www.hoyolab.com/article/47767188",
+          "type": "info"
+        },
+        {
+          "id": "47766653",
+          "title": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
+          "description": "\"I've got quite a few titles to my name: 'Captain,' 'Watchmaker,' 'Governor of Trailhead Harbor'... But if you must ask who I really am, well, seeing as Terra Innominata, this universe, is brimming with wayfarers cast adrift from their homelands, you might just call me 'Hearthlorn.'\"",
+          "created_at": 1797051606,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/db42ef81da9b9f0ab014d09ec568083a_3820736633719163803.png",
+          "url": "https://www.hoyolab.com/article/47766653",
+          "type": "info"
+        },
+        {
+          "id": "47766117",
+          "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
+          "description": "\"It's been a while. Now that I've claimed the Glamoth legacy from Terra Innominata, I can finally meet you in the sunlight. Just an ordinary girl, getting to know you all over again. This time, I want to write Firefly's story not as a Stellaron Hunter or the Glamoth Empress, but on my own terms.\"",
+          "created_at": 1797048006,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/c3f6068de75c2d1fb015e2adec8e4249_787842982423419897.png",
+          "url": "https://www.hoyolab.com/article/47766117",
+          "type": "info"
+        },
+        {
           "id": "47759282",
           "title": "\"Reward Event\" Let's Chat About Terra Innominata! New World Discussion Event",
           "description": "▌Event Introduction Participate in the discussion & share your thoughts on \"Terra Innominata\" for a chance to win a $25 gift card! - Which of the new characters are you looking forward to the most?",
@@ -1489,33 +1516,6 @@
           "created_at": 1796990706,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/54d0b2082be6317a96f027dfb86e8c96_4320055059367529750.jpeg",
           "url": "https://www.hoyolab.com/article/47758192",
-          "type": "info"
-        },
-        {
-          "id": "47758005",
-          "title": "New In Store | V4.8 Traveler from the Film Reel",
-          "description": "In Version 4.8, Yao Guang's brand-new outfit \"Fleeting Glow\" will be available in the in-game Store! The brand-new \"Bangboo Incoming\" Giftbox Bundle and Trailblaze Fashion - Back \"Idol Energy\" will also be available! ※ For more information, please refer to the in-game notice.",
-          "created_at": 1796989808,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/10abfbec5dc5d64944f23d456eb82cb1_1237379733463920952.jpg",
-          "url": "https://www.hoyolab.com/article/47758005",
-          "type": "info"
-        },
-        {
-          "id": "47753871",
-          "title": "The Astral Express crew welcomes aboard Tifa!",
-          "description": "Honkai: Star Rail x FINAL FANTASY VII Remake Series Collaboration Will Commence in 2027 Stay tuned for more details!",
-          "created_at": 1796960404,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/300e5b9d788f8693d0126b793309dda8_592970601389047483.png",
-          "url": "https://www.hoyolab.com/article/47753871",
-          "type": "info"
-        },
-        {
-          "id": "47713469",
-          "title": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
-          "description": "🕙 2026/12/11 19:30 (UTC+8) The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program will release on 2026/12/11 19:30 (UTC+8). \"The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival...\" This program includes special collaboration content and news from another cosmos. Don't forget to tune in~ Follow our official channels to keep up with news on the latest version! YouTube:",
-          "created_at": 1796637603,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/65ed90282e63851c0e85b2a2287a950f_4079451476279926327.jpg",
-          "url": "https://www.hoyolab.com/article/47713469",
           "type": "info"
         }
       ]
