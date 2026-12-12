@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T07:50:59Z",
+  "updatedAt": "2026-12-12T00:56:11Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-11T07:50:56Z",
-      "lastSuccess": "2026-12-11T07:50:56Z",
+      "checkedAt": "2026-12-12T00:56:07Z",
+      "lastSuccess": "2026-12-12T00:56:07Z",
       "error": null,
       "data": {
         "events": [
@@ -393,6 +393,140 @@
             "end_time": 1797948000
           },
           {
+            "id": 108,
+            "name": "",
+            "version": "4.8",
+            "characters": [
+              {
+                "id": 1514,
+                "name": "Ellen",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/c5b076a785620b7604fb3969d42006ab.png",
+                "element": "4",
+                "path": "1",
+                "rarity": 5
+              },
+              {
+                "id": 1515,
+                "name": "Astra Yao",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/1869d9fe44673dd2f6f0135a658a8023.png",
+                "element": "32",
+                "path": "4",
+                "rarity": 5
+              },
+              {
+                "id": 1105,
+                "name": "Natasha",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+                "element": "1",
+                "path": "7",
+                "rarity": 4
+              },
+              {
+                "id": 1106,
+                "name": "Pela",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+                "element": "4",
+                "path": "5",
+                "rarity": 4
+              },
+              {
+                "id": 1215,
+                "name": "Hanya",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+                "element": "1",
+                "path": "4",
+                "rarity": 4
+              }
+            ],
+            "light_cones": [],
+            "start_time": 1797991200,
+            "end_time": 1801425540
+          },
+          {
+            "id": 107,
+            "name": "",
+            "version": "4.8",
+            "characters": [
+              {
+                "id": 1512,
+                "name": "Robin • Summeretto",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+                "element": "16",
+                "path": "8",
+                "rarity": 5
+              },
+              {
+                "id": 1105,
+                "name": "Natasha",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+                "element": "1",
+                "path": "7",
+                "rarity": 4
+              },
+              {
+                "id": 1106,
+                "name": "Pela",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+                "element": "4",
+                "path": "5",
+                "rarity": 4
+              },
+              {
+                "id": 1215,
+                "name": "Hanya",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+                "element": "1",
+                "path": "4",
+                "rarity": 4
+              }
+            ],
+            "light_cones": [],
+            "start_time": 1797991200,
+            "end_time": 1799837940
+          },
+          {
+            "id": 111,
+            "name": "",
+            "version": "4.8",
+            "characters": [
+              {
+                "id": 1513,
+                "name": "Aventurine • Waveflair",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+                "element": "32",
+                "path": "9",
+                "rarity": 5
+              },
+              {
+                "id": 1105,
+                "name": "Natasha",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+                "element": "1",
+                "path": "7",
+                "rarity": 4
+              },
+              {
+                "id": 1106,
+                "name": "Pela",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+                "element": "4",
+                "path": "5",
+                "rarity": 4
+              },
+              {
+                "id": 1215,
+                "name": "Hanya",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+                "element": "1",
+                "path": "4",
+                "rarity": 4
+              }
+            ],
+            "light_cones": [],
+            "start_time": 1799838000,
+            "end_time": 1801425540
+          },
+          {
             "id": 106,
             "name": "",
             "version": "4.7",
@@ -481,6 +615,127 @@
             ],
             "start_time": 1796209200,
             "end_time": 1797948000
+          },
+          {
+            "id": 110,
+            "name": "",
+            "version": "4.8",
+            "characters": [],
+            "light_cones": [
+              {
+                "id": 23063,
+                "name": "Rise and Sing",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ae41e7a2e0ed025a4f162c8da96c584.png",
+                "path": "8",
+                "rarity": 5
+              },
+              {
+                "id": 21013,
+                "name": "Make the World Clamor",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+                "path": "3",
+                "rarity": 4
+              },
+              {
+                "id": 21015,
+                "name": "Resolution Shines As Pearls of Sweat",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+                "path": "5",
+                "rarity": 4
+              },
+              {
+                "id": 21043,
+                "name": "Concert for Two",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+                "path": "6",
+                "rarity": 4
+              }
+            ],
+            "start_time": 1797991200,
+            "end_time": 1799837940
+          },
+          {
+            "id": 109,
+            "name": "",
+            "version": "4.8",
+            "characters": [],
+            "light_cones": [
+              {
+                "id": 23066,
+                "name": "No Shifts on Rainy Days",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/0b2e08f6e3d8c55ac69becd6679c21be.png",
+                "path": "1",
+                "rarity": 5
+              },
+              {
+                "id": 23067,
+                "name": "Shine Bright Like Her",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/d419a394cf6f45cc71f2927ee539ce43.png",
+                "path": "4",
+                "rarity": 5
+              },
+              {
+                "id": 21013,
+                "name": "Make the World Clamor",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+                "path": "3",
+                "rarity": 4
+              },
+              {
+                "id": 21015,
+                "name": "Resolution Shines As Pearls of Sweat",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+                "path": "5",
+                "rarity": 4
+              },
+              {
+                "id": 21043,
+                "name": "Concert for Two",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+                "path": "6",
+                "rarity": 4
+              }
+            ],
+            "start_time": 1797991200,
+            "end_time": 1801425540
+          },
+          {
+            "id": 112,
+            "name": "",
+            "version": "4.8",
+            "characters": [],
+            "light_cones": [
+              {
+                "id": 23064,
+                "name": "Summer Rides the Surf",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7785430549efc872c80eaf92c36b674.png",
+                "path": "9",
+                "rarity": 5
+              },
+              {
+                "id": 21013,
+                "name": "Make the World Clamor",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+                "path": "3",
+                "rarity": 4
+              },
+              {
+                "id": 21015,
+                "name": "Resolution Shines As Pearls of Sweat",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+                "path": "5",
+                "rarity": 4
+              },
+              {
+                "id": 21043,
+                "name": "Concert for Two",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+                "path": "6",
+                "rarity": 4
+              }
+            ],
+            "start_time": 1799838000,
+            "end_time": 1801425540
           }
         ],
         "challenges": [
@@ -881,10 +1136,19 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-11T07:50:59Z",
-      "lastSuccess": "2026-12-11T07:50:59Z",
+      "checkedAt": "2026-12-12T00:56:11Z",
+      "lastSuccess": "2026-12-12T00:56:11Z",
       "error": null,
       "data": [
+        {
+          "id": "47758004",
+          "title": "Version 4.8 Store Update",
+          "description": "Hello, Trailblazers! In Version 4.8, Yao Guang's brand-new outfit \"Fleeting Glow\" will be available in the in-game Store! In addition, the brand-new \"Bangboo Incoming\" Giftbox Bundle and Trailblaze Fashion - Back \"Idol Energy\" will also be available at a special discount. Purchase the Giftbox Bundle to get a themed Namecard, Chat Box, and more!",
+          "created_at": 1796989805,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/62e80eb52d2feb9a92284ce3952a1ace_6842754848354895676.png",
+          "url": "https://www.hoyolab.com/article/47758004",
+          "type": "notice"
+        },
         {
           "id": "47743977",
           "title": "Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time",
@@ -1012,18 +1276,18 @@
           "type": "notice"
         },
         {
-          "id": "47252072",
-          "title": "\"Grab Your Opening Gifts\" Event Details",
-          "description": "Let the show begin! Aha brought a ton of great gifts! THEY sure have clout! ■Collection Time After the Version 4.7 update on 2026/11/11 – 2026/12/23 05:59 (UTC+8) ■Requirement Trailblaze Level ≥ 4 ▌Affinitive Starveil",
-          "created_at": 1793362807,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/30/09d22b6552bf3f58ab9c4aaba917fc94_172118495244651005.png",
-          "url": "https://www.hoyolab.com/article/47252072",
-          "type": "notice"
+          "id": "47758139",
+          "title": "Event with Rewards — Join Our V4.8 Preview Discussion! What Are You Looking Forward to in V4.8?",
+          "description": "Greetings, Trailblazers! The Version 4.8 preview stream has concluded. What are you looking forward to in the new version? Participate in the 4.8 Version Preview live discussion, and get a guaranteed personal homepage background!",
+          "created_at": 1796990406,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/13dd0be6b567b098132a6f0f544f490c_7264798325235646825.png",
+          "url": "https://www.hoyolab.com/article/47758139",
+          "type": "event"
         },
         {
           "id": "47580005",
           "title": "Honkai: Star Rail HoYoFair 2026 Special Fan Art Program \"Red Velvet Friday\"",
-          "description": "Remember that indescribable feeling you get when the lights begin to dim? Somehow, you feel good in a place like this. Red Velvet Market, we see the goods in you. Program List The \"Red Velvet Friday\" HoYoFair Impression Trailer is currently available",
+          "description": "Remember that indescribable feeling you get when the lights begin to dim? Somehow, you feel good in a place like this. Red Velvet Market, we see the goods in you. Don't forget to redeem your HoYoFair special code before 2026/12/17!",
           "created_at": 1795777206,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/26/2a93a8e62f8500762fc8cb2d9e2cad21_1636632135812860013.jpeg",
           "url": "https://www.hoyolab.com/article/47580005",
@@ -1120,13 +1384,121 @@
           "type": "event"
         },
         {
-          "id": "45858065",
-          "title": "Depart Anew When the Phantasmoon is Full | Share Screenshots to Win Stellar Jades and Gift Cards",
-          "description": "The villain character comes charging in, yelling stuff about sacrifice and destruction! Hehe, good thing Himeko fulfilled her promise with a certain \"someone\" under the full Phantasmoon, obtained the strength of the giant robot \"Starblazer,\" and came out on top with the Express Crew. Navigator Himeko will continue to lead the Express Crew forward. I bet the Trailblazer and Himeko have a ton of stories to tell too, right? Follow the instructions in this post to share your \"story\" with Himeko, and the Express Crew will randomly select 195 Trailblazers to receive Stellar Jades and gift card rewards. ※ Reviews or posts with screenshots are more likely to be picked by the Express Crew! ▌ Event Duration",
-          "created_at": 1784106006,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/07/13/458da72b7faeb48f720f9099aa6f9a5a_6878259505548510034.jpg",
-          "url": "https://www.hoyolab.com/article/45858065",
-          "type": "event"
+          "id": "47759282",
+          "title": "\"Reward Event\" Let's Chat About Terra Innominata! New World Discussion Event",
+          "description": "▌Event Introduction Participate in the discussion & share your thoughts on \"Terra Innominata\" for a chance to win a $25 gift card! - Which of the new characters are you looking forward to the most?",
+          "created_at": 1796994907,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/9e5c7c1994a2bcde4fba74f01a66c80e_2611358806050966692.png",
+          "url": "https://www.hoyolab.com/article/47759282",
+          "type": "info"
+        },
+        {
+          "id": "47759133",
+          "title": "Innominate Negative | Firefly",
+          "description": "The girl who flies to the flames will once again ignite the long night. Welcome to Terra Innominata.",
+          "created_at": 1796994307,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ed69b04e9bfd060231821253ee74ca99_6968609402833442418.png",
+          "url": "https://www.hoyolab.com/article/47759133",
+          "type": "info"
+        },
+        {
+          "id": "47759078",
+          "title": "Innominate Negative | Kafka",
+          "description": "An anonymous old friend shall pluck the fruit of a wish. Welcome to Terra Innominata.",
+          "created_at": 1796994006,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/d34b542210cae93fdd70196a71665ace_7008240095301975121.png",
+          "url": "https://www.hoyolab.com/article/47759078",
+          "type": "info"
+        },
+        {
+          "id": "47759010",
+          "title": "Innominate Negative | Xuan Quan",
+          "description": "The Vidyadhara General shall stir the Myriads that encompass all things. Welcome to Terra Innominata.",
+          "created_at": 1796993706,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
+          "url": "https://www.hoyolab.com/article/47759010",
+          "type": "info"
+        },
+        {
+          "id": "47758947",
+          "title": "Innominate Negative | Obsidian",
+          "description": "A haughty sanguivore shall sip upon the greed of all living beings. Welcome to Terra Innominata.",
+          "created_at": 1796993406,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
+          "url": "https://www.hoyolab.com/article/47758947",
+          "type": "info"
+        },
+        {
+          "id": "47758881",
+          "title": "Innominate Negative | Berta III",
+          "description": "A genius-in-waiting shall offer a generous treat of sweets. Welcome to Terra Innominata.",
+          "created_at": 1796993107,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
+          "url": "https://www.hoyolab.com/article/47758881",
+          "type": "info"
+        },
+        {
+          "id": "47758810",
+          "title": "Innominate Negative | Hearthlorn",
+          "description": "A hearth-lorn captain will return to the place he drowned. Welcome to Terra Innominata.",
+          "created_at": 1796992806,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/52b3cae105e71db26d5bbe0f79e6d91c_112406720249665432.png",
+          "url": "https://www.hoyolab.com/article/47758810",
+          "type": "info"
+        },
+        {
+          "id": "47758731",
+          "title": "Innominate Negative | Terminus",
+          "description": "Welcome to my darkroom, where destiny is developed.",
+          "created_at": 1796992505,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
+          "url": "https://www.hoyolab.com/article/47758731",
+          "type": "info"
+        },
+        {
+          "id": "47758570",
+          "title": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page Is Now Live",
+          "description": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Welcome, Trailblazers! Click the link to visit the new version highlights page.",
+          "created_at": 1796991906,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/5cfeec316c448606d679ff3374b65020_261831007138647788.jpg",
+          "url": "https://www.hoyolab.com/article/47758570",
+          "type": "info"
+        },
+        {
+          "id": "47758481",
+          "title": "A Brief on the Version 4.8 Special Program",
+          "description": "The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program has concluded. Brand-new characters, maps, and events are about to come online. Please board the Astral Express at that time and embark on a new adventure! Special Program Replay:",
+          "created_at": 1796991608,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de4eaa29c88f384638c7395bfc79f4a1_8465417860285933853.jpg",
+          "url": "https://www.hoyolab.com/article/47758481",
+          "type": "info"
+        },
+        {
+          "id": "47758283",
+          "title": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
+          "description": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... ※ This video contains content in development. Please refer to the official launch version for final content.",
+          "created_at": 1796991007,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/d1c25cc3b0923fbb2bef755fbc2984b6_6648217409001911485.png",
+          "url": "https://www.hoyolab.com/article/47758283",
+          "type": "info"
+        },
+        {
+          "id": "47758192",
+          "title": "Innominate Negative Trailer — \"Final Stop: Scene 1\" | Honkai: Star Rail",
+          "description": "INT. Terra Innominata — Night. Finality. Trailblaze. Attention! Attention! The Astral Express is about to arrive at— It comes from the end of time, bound for the moment the universe shatters. Slaves, prisoners, board the Express! Leave behind the sights of the past and mortal names, for they no longer hold any meaning. All you have to do is remember, and follow... THEY are Terminus, the Finality, the usurper of the future, and the king of infinite destinies.",
+          "created_at": 1796990706,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/54d0b2082be6317a96f027dfb86e8c96_4320055059367529750.jpeg",
+          "url": "https://www.hoyolab.com/article/47758192",
+          "type": "info"
+        },
+        {
+          "id": "47758005",
+          "title": "New In Store | V4.8 Traveler from the Film Reel",
+          "description": "In Version 4.8, Yao Guang's brand-new outfit \"Fleeting Glow\" will be available in the in-game Store! The brand-new \"Bangboo Incoming\" Giftbox Bundle and Trailblaze Fashion - Back \"Idol Energy\" will also be available! ※ For more information, please refer to the in-game notice.",
+          "created_at": 1796989808,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/10abfbec5dc5d64944f23d456eb82cb1_1237379733463920952.jpg",
+          "url": "https://www.hoyolab.com/article/47758005",
+          "type": "info"
         },
         {
           "id": "47753871",
@@ -1144,123 +1516,6 @@
           "created_at": 1796637603,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/65ed90282e63851c0e85b2a2287a950f_4079451476279926327.jpg",
           "url": "https://www.hoyolab.com/article/47713469",
-          "type": "info"
-        },
-        {
-          "id": "47710157",
-          "title": "Terra Innominata | At the end of all things, the stars give their answer.",
-          "description": "The shifting sands of Finality flow through the fissures of the universe, carrying a signal from another cosmos. On the dark side of the subspace gate lies the end of all things, and a starry world that beckons the Trailblaze. ———————— On December 11, a new course will emerge from the other side. The Version 5.0 character preview segment will be released on December 12.",
-          "created_at": 1796616006,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/04/d8ac4b492cfefcec5c2dd0b3ca1037df_7555571944902497231.jpg",
-          "url": "https://www.hoyolab.com/article/47710157",
-          "type": "info"
-        },
-        {
-          "id": "47597060",
-          "title": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (II)",
-          "description": "\"Let's go. It's time to make our voices heard, and rewrite the future of the cosmos.\"",
-          "created_at": 1795924805,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/27/8cdf1dfe4a3b1ea1ae6717551a43e159_7921455269177310086.jpg",
-          "url": "https://www.hoyolab.com/article/47597060",
-          "type": "info"
-        },
-        {
-          "id": "47576352",
-          "title": "New Honkai: Star Rail Merchandise Available on Amazon!",
-          "description": "This release, we're bringing major new drops, headlined by the Phainon Elite Gaming Controller With Haptic Feedback and the Cyrene Ripples of Past Reverie Mechanical Keyboard! The controller's right side is engraved with an image of Phainon and comes equipped with the Self-Developed Force-Adjustable Alloy Joystick 3.0 and multiple smart interactive modes to unlock! The keyboard features an exclusive Cyrene-themed color palette, complete with a uniquely stunning heart-shaped lighting design~ We are also rolling out the Gift+ Series Sunday Figure 1/8 Figure Star Rail LIVE Ver. and the Hyacine 1/8 Figure. Sunday is dressed in a black tailcoat, his halo gleaming with a metal luster as he strikes an incredibly elegant pose with raised hands. Hyacine looks lively and energetic with a bright smile, her skirt fluttering lightly with her stride. In addition, the all-new POTEPOTTE-R Series Sitting Epoxy Figures are now available. Their adorable tilted heads are guaranteed to soothe your heart! And there's more: a lineup of Cyrene-themed Impression Series accessories, including a ring set, a mechanical watch, a shoulder bag, and more~",
-          "created_at": 1795744805,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/25/5ab288af3b4921c395b9edfda24513b7_8812693894503570007.jpg",
-          "url": "https://www.hoyolab.com/article/47576352",
-          "type": "info"
-        },
-        {
-          "id": "47559323",
-          "title": "V4.7 Discord Quest Is Ending Soon!",
-          "description": "Trailblazers, the V4.7 Discord Quest will end on December 1! Remember to participate in the event and claim your rewards in time~ Join Now: https://hoyo.link/5nVmwECaT",
-          "created_at": 1795586408,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/18/4f3cc35e64a76923a443a02a84b785a3_8496514012114198431.png",
-          "url": "https://www.hoyolab.com/article/47559323",
-          "type": "info"
-        },
-        {
-          "id": "47558482",
-          "title": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
-          "description": "\"After today, the cosmos will know that standing behind the Astral Express are two gods, joining hands and setting out once more.\"",
-          "created_at": 1795579204,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/24/e791f3415cf7106454960a4605113285_7501755532425701972.jpg",
-          "url": "https://www.hoyolab.com/article/47558482",
-          "type": "info"
-        },
-        {
-          "id": "47507004",
-          "title": "Log in to claim a limited 5-star character",
-          "description": "Hello, Trailblazers~ From after the Version 4.8 update until the end of Version 5.0, log in to claim the limited 5-star character Astra Yao (Harmony: Quantum) ×1 and materials to build her to Lv. 60!",
-          "created_at": 1795173303,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/20/22db3247b2cb81d269efcfefa859fc79_6297321972937703389.jpg",
-          "url": "https://www.hoyolab.com/article/47507004",
-          "type": "info"
-        },
-        {
-          "id": "47464625",
-          "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.7 Strategy Guides Contest Event Is In Full Swing!",
-          "description": "Hello, Trailblazers! Team comp secrets and build experience for Aeon ★ Aha, strategy considerations for the Treasures Lightward gameplay, flashes of inspiration when clearing stages, clever combinations in Currency Wars... We cordially invite you to embark on this new interstellar journey With wisdom as your pen and courage as your ink, write your own unique chapter. Share inspiration, exchange insights, and journey hand in hand with fellow pathstriders among the stars, letting the radiance of thought and creativity illuminate the cosmic seas! Submit your strategy guide, share your exclusive tips, and win 6,000 Stellar Jades!",
-          "created_at": 1794830405,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/05/06ad34e165a0c69f0d8b1e3a722cbcd4_8717633232709488345.jpg",
-          "url": "https://www.hoyolab.com/article/47464625",
-          "type": "info"
-        },
-        {
-          "id": "47436372",
-          "title": "Welcome to Arcadia | Invitation from the Starfroster",
-          "description": "President! The wicked president sent an invitation, saying all the furbos at the agency are invited to visit the Starfroster~ The furbos are squeaky clean and smelling sweet, just waiting for you to say the word, President! ✧ All rights reserved by Furbobo Weekly ✧ ✧ Any Similarities? Blame Aha ✧",
-          "created_at": 1794628807,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/13/0f08fa62a217dea6ccc5f73674f400ef_2260129078735765371.jpg",
-          "url": "https://www.hoyolab.com/article/47436372",
-          "type": "info"
-        },
-        {
-          "id": "47425538",
-          "title": "\"Reward Event\" Aeon ★ Aha Strategy Discussion Event",
-          "description": "To play, to trick, to hunt... Please bear witness to an improv tour where humans and gods dance as one! Aeon ★ Aha has arrived! We are inviting all Trailblazers to join in a character strategy discussion to share build suggestions, combat combinations, and team setups to help her achieve maximum potential! Join the conversation for a chance to win a $25 gift card! Join Now:",
-          "created_at": 1794546004,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/68edff10c1ad68d26dcd9d86482600f0_8462664871200745470.jpg",
-          "url": "https://www.hoyolab.com/article/47425538",
-          "type": "info"
-        },
-        {
-          "id": "47424980",
-          "title": "Destiny's Magic",
-          "description": "A deck of magic cards that foretell destiny. You're welcome to think of them as a friend's blessing: a wish that joy will always accompany you on the long journey ahead.",
-          "created_at": 1794542409,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/b7cfae5b9186630858f7ce9c59b642f0_1643620569699003821.jpg",
-          "url": "https://www.hoyolab.com/article/47424980",
-          "type": "info"
-        },
-        {
-          "id": "47424584",
-          "title": "Powerful Enemy Dossifur | Divine Skull of Indulgence",
-          "description": "You're asking where the Paraprince went? Huh? You sent Paraprince to fight the Voracity? For real!? Hehe, for this issue, let's have the former president of Furbobo Weekly, the Aeon of Elation (aka me), take the stage!",
-          "created_at": 1794538808,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/12/e25f1ff58801a3c6a5233652741eaa20_4297805326964139928.jpg",
-          "url": "https://www.hoyolab.com/article/47424584",
-          "type": "info"
-        },
-        {
-          "id": "47424274",
-          "title": "New Honkai: Star Rail Merchandise Available on Amazon!",
-          "description": "The Gift+ Series \"Firefly 1/8 Figure Spring Missive Ver.\" makes its grand debut! The Firefly figure carries a spring theme, capturing her lively demeanor and a dreamy atmosphere~ Also making its debut is the \"Girls' Dorm Series\" merchandise, featuring Firefly, Kafka, Robin, and Silver Wolf. This release spans a variety of items across the character portrait series and chibi series. Come experience their cozy daily dorm life together~ The \"Character-Themed Impression Series\" silk scarves for Aventurine • Waveflair and Sparxie have also hit the shelves, available in both square and long styles. So, come explore diverse and intricate outfit inspirations! 〓Promotion Period〓 2026/11/13 00:00:00 – 2026/11/23 23:59:59 (PST)",
-          "created_at": 1794535201,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/10/32007491898cf11e353355c00aebb65f_6371389341308109125.png",
-          "url": "https://www.hoyolab.com/article/47424274",
-          "type": "info"
-        },
-        {
-          "id": "47415456",
-          "title": "[Event with Rewards] Aeon ★ Aha Spotlight — Reddit Event!",
-          "description": "To play, to trick, to hunt... Please bear witness to an improv tour where humans and gods dance as one! It's time to shine a spotlight on Aeon ★ Aha! Create original art, memes, or discussions focused on Aeon ★ Aha and post them on our subreddit for a chance to win gift cards worth up to $50! Join Now:",
-          "created_at": 1794470402,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/12/4a4330c6cb556de6f1de5ebb024c4021_4596528723736013792.jpg",
-          "url": "https://www.hoyolab.com/article/47415456",
           "type": "info"
         }
       ]
