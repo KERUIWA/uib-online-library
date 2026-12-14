@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T15:13:37Z",
+  "updatedAt": "2026-12-14T10:20:04Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-12T00:56:07Z",
-      "lastSuccess": "2026-12-12T00:56:07Z",
+      "checkedAt": "2026-12-14T10:20:02Z",
+      "lastSuccess": "2026-12-14T10:20:02Z",
       "error": null,
       "data": {
         "events": [
@@ -740,11 +740,11 @@
         ],
         "challenges": [
           {
-            "id": 1036,
-            "name": "Survival of the Fittest",
+            "id": 1037,
+            "name": "Echo of Darkness",
             "type_name": "ChallengeTypeChasm",
-            "start_time": 1793588400,
-            "end_time": 1797217200,
+            "start_time": 1797217200,
+            "end_time": 1800846000,
             "rewards": [
               {
                 "id": 1,
@@ -964,71 +964,6 @@
               }
             ],
             "special_reward": null
-          },
-          {
-            "id": 1037,
-            "name": "Echo of Darkness",
-            "type_name": "ChallengeTypeChasm",
-            "start_time": 1797217200,
-            "end_time": 1800846000,
-            "rewards": [
-              {
-                "id": 1,
-                "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-                "rarity": "5",
-                "amount": 900
-              },
-              {
-                "id": 262,
-                "name": "Jade Feather",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
-                "rarity": "5",
-                "amount": 600
-              },
-              {
-                "id": 213,
-                "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
-                "rarity": "4",
-                "amount": 24
-              },
-              {
-                "id": 223,
-                "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
-                "rarity": "4",
-                "amount": 12
-              },
-              {
-                "id": 233,
-                "name": "Lost Crystal",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
-                "rarity": "4",
-                "amount": 24
-              },
-              {
-                "id": 261,
-                "name": "Lucent Afterglow",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
-                "rarity": "4",
-                "amount": 96
-              },
-              {
-                "id": 2,
-                "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
-                "rarity": "3",
-                "amount": 360000
-              }
-            ],
-            "special_reward": {
-              "id": 1,
-              "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-              "rarity": "5",
-              "amount": 900
-            }
           }
         ]
       }
@@ -1136,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-12T15:13:37Z",
-      "lastSuccess": "2026-12-12T15:13:37Z",
+      "checkedAt": "2026-12-14T10:20:04Z",
+      "lastSuccess": "2026-12-14T10:20:04Z",
       "error": null,
       "data": [
         {
@@ -1384,6 +1319,15 @@
           "type": "event"
         },
         {
+          "id": "47788144",
+          "title": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
+          "description": "A brand-new volume of the Developer Radio is here~ Come check out all the latest updates!",
+          "created_at": 1797220806,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
+          "url": "https://www.hoyolab.com/article/47788144",
+          "type": "info"
+        },
+        {
           "id": "47767188",
           "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
           "description": "\"We chose our own destiny, not the other way around.\" A fateless one, a nameless land. A choice divides the path into light and shadow. Go against the river of time! The Trailblaze and the Finality are bound to converge... Will this journey lead us starward, or endward?",
@@ -1507,15 +1451,6 @@
           "created_at": 1796991007,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/d1c25cc3b0923fbb2bef755fbc2984b6_6648217409001911485.png",
           "url": "https://www.hoyolab.com/article/47758283",
-          "type": "info"
-        },
-        {
-          "id": "47758192",
-          "title": "Innominate Negative Trailer — \"Final Stop: Scene 1\" | Honkai: Star Rail",
-          "description": "INT. Terra Innominata — Night. Finality. Trailblaze. Attention! Attention! The Astral Express is about to arrive at— It comes from the end of time, bound for the moment the universe shatters. Slaves, prisoners, board the Express! Leave behind the sights of the past and mortal names, for they no longer hold any meaning. All you have to do is remember, and follow... THEY are Terminus, the Finality, the usurper of the future, and the king of infinite destinies.",
-          "created_at": 1796990706,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/54d0b2082be6317a96f027dfb86e8c96_4320055059367529750.jpeg",
-          "url": "https://www.hoyolab.com/article/47758192",
           "type": "info"
         }
       ]
