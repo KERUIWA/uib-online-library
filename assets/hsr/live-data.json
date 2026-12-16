@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:06:28Z",
+  "updatedAt": "2026-12-16T03:59:22Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-15T08:06:28Z",
-      "lastSuccess": "2026-12-15T08:06:28Z",
+      "checkedAt": "2026-12-16T03:59:22Z",
+      "lastSuccess": "2026-12-16T03:59:22Z",
       "error": null,
       "data": [
         {
@@ -1319,6 +1319,15 @@
           "type": "event"
         },
         {
+          "id": "47809826",
+          "title": "Character Preview | Ellen",
+          "description": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Ellen (Destruction: Ice) and the Light Cone \"No Shifts on Rainy Days\" (Destruction)!",
+          "created_at": 1797390011,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/5414cab1bf5ae0e322b118142dfd81eb_6245175744182520197.jpg",
+          "url": "https://www.hoyolab.com/article/47809826",
+          "type": "info"
+        },
+        {
           "id": "47798917",
           "title": "\"They'll find me, and this... behind me.\"",
           "description": "Let the Finality lend you THEIR vision for half a minute...",
@@ -1442,15 +1451,6 @@
           "created_at": 1796991906,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/5cfeec316c448606d679ff3374b65020_261831007138647788.jpg",
           "url": "https://www.hoyolab.com/article/47758570",
-          "type": "info"
-        },
-        {
-          "id": "47758481",
-          "title": "A Brief on the Version 4.8 Special Program",
-          "description": "The Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program has concluded. Brand-new characters, maps, and events are about to come online. Please board the Astral Express at that time and embark on a new adventure! Special Program Replay:",
-          "created_at": 1796991608,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de4eaa29c88f384638c7395bfc79f4a1_8465417860285933853.jpg",
-          "url": "https://www.hoyolab.com/article/47758481",
           "type": "info"
         }
       ]
