@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T03:59:22Z",
+  "updatedAt": "2026-12-16T15:06:22Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-16T03:59:22Z",
-      "lastSuccess": "2026-12-16T03:59:22Z",
+      "checkedAt": "2026-12-16T15:06:22Z",
+      "lastSuccess": "2026-12-16T15:06:22Z",
       "error": null,
       "data": [
         {
@@ -1319,6 +1319,15 @@
           "type": "event"
         },
         {
+          "id": "47811354",
+          "title": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
+          "description": "After Keeping Up With Star Rail aired, viewers showed immense interest in Miss Ellen. Hence, an Interastral Peace Entertainment reporter immediately reached out to her for an exclusive interview. \"Hello, Miss Ellen! Thank you for accepting our interview!\" Ellen: Zzz... \"Miss Ellen, could we know where your hometown is?\" Ellen: Zzz... \"Um, excuse me, Miss Ellen... Are you asleep?\" Ellen: Zzz... ※ The stats displayed in the combat demo is for reference only. Please regard the launch version as final.",
+          "created_at": 1797393606,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/0231cfb04d19fc32e26a4e9ce3e48338_5434377992129981646.jpeg",
+          "url": "https://www.hoyolab.com/article/47811354",
+          "type": "info"
+        },
+        {
           "id": "47809826",
           "title": "Character Preview | Ellen",
           "description": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Ellen (Destruction: Ice) and the Light Cone \"No Shifts on Rainy Days\" (Destruction)!",
@@ -1442,15 +1451,6 @@
           "created_at": 1796992505,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
           "url": "https://www.hoyolab.com/article/47758731",
-          "type": "info"
-        },
-        {
-          "id": "47758570",
-          "title": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page Is Now Live",
-          "description": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Welcome, Trailblazers! Click the link to visit the new version highlights page.",
-          "created_at": 1796991906,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/08/5cfeec316c448606d679ff3374b65020_261831007138647788.jpg",
-          "url": "https://www.hoyolab.com/article/47758570",
           "type": "info"
         }
       ]
