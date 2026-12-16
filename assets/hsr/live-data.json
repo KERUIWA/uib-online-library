@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:06:22Z",
+  "updatedAt": "2026-12-16T22:48:57Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-16T15:06:22Z",
-      "lastSuccess": "2026-12-16T15:06:22Z",
+      "checkedAt": "2026-12-16T22:48:57Z",
+      "lastSuccess": "2026-12-16T22:48:57Z",
       "error": null,
       "data": [
         {
@@ -1211,21 +1211,21 @@
           "type": "notice"
         },
         {
-          "id": "47758139",
-          "title": "Event with Rewards — Join Our V4.8 Preview Discussion! What Are You Looking Forward to in V4.8?",
-          "description": "Greetings, Trailblazers! The Version 4.8 preview stream has concluded. What are you looking forward to in the new version? Participate in the 4.8 Version Preview live discussion, and get a guaranteed personal homepage background!",
-          "created_at": 1796990406,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/13dd0be6b567b098132a6f0f544f490c_7264798325235646825.png",
-          "url": "https://www.hoyolab.com/article/47758139",
-          "type": "event"
-        },
-        {
           "id": "47580005",
           "title": "Honkai: Star Rail HoYoFair 2026 Special Fan Art Program \"Red Velvet Friday\"",
           "description": "Remember that indescribable feeling you get when the lights begin to dim? Somehow, you feel good in a place like this. Red Velvet Market, we see the goods in you. Don't forget to redeem your HoYoFair special code before 2026/12/17!",
           "created_at": 1795777206,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/26/2a93a8e62f8500762fc8cb2d9e2cad21_1636632135812860013.jpeg",
           "url": "https://www.hoyolab.com/article/47580005",
+          "type": "event"
+        },
+        {
+          "id": "47758139",
+          "title": "Event with Rewards — Join Our V4.8 Preview Discussion! What Are You Looking Forward to in V4.8?",
+          "description": "Greetings, Trailblazers! The Version 4.8 preview stream has concluded. What are you looking forward to in the new version? Participate in the 4.8 Version Preview live discussion, and get a guaranteed personal homepage background!",
+          "created_at": 1796990406,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/13dd0be6b567b098132a6f0f544f490c_7264798325235646825.png",
+          "url": "https://www.hoyolab.com/article/47758139",
           "type": "event"
         },
         {
