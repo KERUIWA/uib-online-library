@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:48:57Z",
+  "updatedAt": "2026-12-17T09:00:01Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-16T22:48:57Z",
-      "lastSuccess": "2026-12-16T22:48:57Z",
+      "checkedAt": "2026-12-17T09:00:01Z",
+      "lastSuccess": "2026-12-17T09:00:01Z",
       "error": null,
       "data": [
         {
@@ -1319,6 +1319,24 @@
           "type": "event"
         },
         {
+          "id": "47838673",
+          "title": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
+          "description": "Legend has it that on the final day of creating the cosmos, God declared, \"Let there be astral music!\" And so, Astra Yao was born. ※ The stats displayed in the combat demo is for reference only. Please regard the launch version as final.",
+          "created_at": 1797480003,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/17/0/3563bfce4e8eaa579ce74ba4ddc2df1e_6529997423280846410.jpeg",
+          "url": "https://www.hoyolab.com/article/47838673",
+          "type": "info"
+        },
+        {
+          "id": "47838044",
+          "title": "Character Preview | Astra Yao",
+          "description": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Astra Yao (Harmony: Quantum) and the Light Cone \"Shine Bright Like Her (Harmony)\"!",
+          "created_at": 1797476411,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/cbb699896e517cbc370b54651412067e_7739095578356968642.jpg",
+          "url": "https://www.hoyolab.com/article/47838044",
+          "type": "info"
+        },
+        {
           "id": "47811354",
           "title": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
           "description": "After Keeping Up With Star Rail aired, viewers showed immense interest in Miss Ellen. Hence, an Interastral Peace Entertainment reporter immediately reached out to her for an exclusive interview. \"Hello, Miss Ellen! Thank you for accepting our interview!\" Ellen: Zzz... \"Miss Ellen, could we know where your hometown is?\" Ellen: Zzz... \"Um, excuse me, Miss Ellen... Are you asleep?\" Ellen: Zzz... ※ The stats displayed in the combat demo is for reference only. Please regard the launch version as final.",
@@ -1433,24 +1451,6 @@
           "created_at": 1796993107,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
           "url": "https://www.hoyolab.com/article/47758881",
-          "type": "info"
-        },
-        {
-          "id": "47758810",
-          "title": "Innominate Negative | Hearthlorn",
-          "description": "A hearth-lorn captain will return to the place he drowned. Welcome to Terra Innominata.",
-          "created_at": 1796992806,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/52b3cae105e71db26d5bbe0f79e6d91c_112406720249665432.png",
-          "url": "https://www.hoyolab.com/article/47758810",
-          "type": "info"
-        },
-        {
-          "id": "47758731",
-          "title": "Innominate Negative | Terminus",
-          "description": "Welcome to my darkroom, where destiny is developed.",
-          "created_at": 1796992505,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/afb76c153b902dd4d457241fbb296075_441463656204463863.png",
-          "url": "https://www.hoyolab.com/article/47758731",
           "type": "info"
         }
       ]
