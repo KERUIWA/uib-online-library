@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:00:01Z",
+  "updatedAt": "2026-12-19T03:48:05Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-17T09:00:01Z",
-      "lastSuccess": "2026-12-17T09:00:01Z",
+      "checkedAt": "2026-12-19T03:48:05Z",
+      "lastSuccess": "2026-12-19T03:48:05Z",
       "error": null,
       "data": [
         {
@@ -1319,6 +1319,15 @@
           "type": "event"
         },
         {
+          "id": "47867192",
+          "title": "\"Traveler from the Film Reel\" Version 4.8 Preview",
+          "description": "Greetings, Trailblazer! Let's take a look at the new events coming in Version 4.8!",
+          "created_at": 1797649207,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/42ae7ff764a8f20c20c6e9b4fd77a331_8866129410288619794.jpg",
+          "url": "https://www.hoyolab.com/article/47867192",
+          "type": "info"
+        },
+        {
           "id": "47838673",
           "title": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
           "description": "Legend has it that on the final day of creating the cosmos, God declared, \"Let there be astral music!\" And so, Astra Yao was born. ※ The stats displayed in the combat demo is for reference only. Please regard the launch version as final.",
@@ -1442,15 +1451,6 @@
           "created_at": 1796993406,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
           "url": "https://www.hoyolab.com/article/47758947",
-          "type": "info"
-        },
-        {
-          "id": "47758881",
-          "title": "Innominate Negative | Berta III",
-          "description": "A genius-in-waiting shall offer a generous treat of sweets. Welcome to Terra Innominata.",
-          "created_at": 1796993107,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/201924902da472dce89a83e68afc6f09_5024513669179670389.png",
-          "url": "https://www.hoyolab.com/article/47758881",
           "type": "info"
         }
       ]
