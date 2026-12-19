@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T03:48:05Z",
+  "updatedAt": "2026-12-19T09:43:03Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,10 +1071,19 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-19T03:48:05Z",
-      "lastSuccess": "2026-12-19T03:48:05Z",
+      "checkedAt": "2026-12-19T09:43:03Z",
+      "lastSuccess": "2026-12-19T09:43:03Z",
       "error": null,
       "data": [
+        {
+          "id": "47868266",
+          "title": "Version 4.8 \"Nameless Honor\" Update",
+          "description": "Hello, Trailblazers! During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny. After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680. In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams, and more! If the Trailblazer unlocks the Nameless Medal, in addition to the previous rewards, they will immediately increase their Honor level by 10, and obtain the avatar \"Ellen: Game On,\" the avatar \"Astra Yao: Game On,\" Light Cone Memory Shard ×1, Stellar Jade ×200, and Fuel rewards! ▌Start Date",
+          "created_at": 1797656407,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/dcc1600e3b04ed0e7c5992d7f2a64240_8422951557961518185.png",
+          "url": "https://www.hoyolab.com/article/47868266",
+          "type": "notice"
+        },
         {
           "id": "47758004",
           "title": "Version 4.8 Store Update",
@@ -1202,15 +1211,6 @@
           "type": "notice"
         },
         {
-          "id": "47252509",
-          "title": "\"Cosmic Aesthetics: Phantasia Showstage\" Outfit Draw Event Details",
-          "description": "Hello, Trailblazers! Starlight and moonlight adorn the Lotto Goddess's bespoke outfit. Aeon ★ Aha's new outfit \"Star Lotto\" will be available in Version 4.7! ▌\"Phantasia Showstage\" Outfit Draw Event Details",
-          "created_at": 1793364307,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/29/89bb5e1b0033f7915090bfe1c8e9cea5_8205611972943861976.png",
-          "url": "https://www.hoyolab.com/article/47252509",
-          "type": "notice"
-        },
-        {
           "id": "47580005",
           "title": "Honkai: Star Rail HoYoFair 2026 Special Fan Art Program \"Red Velvet Friday\"",
           "description": "Remember that indescribable feeling you get when the lights begin to dim? Somehow, you feel good in a place like this. Red Velvet Market, we see the goods in you. Don't forget to redeem your HoYoFair special code before 2026/12/17!",
@@ -1317,6 +1317,15 @@
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/07/23/e505230909b1b20e9a307069ff09f820_4582119469163907002.png",
           "url": "https://www.hoyolab.com/article/45978005",
           "type": "event"
+        },
+        {
+          "id": "47867689",
+          "title": "Planarcadia \"Beauty\" Accumulation (99/100)",
+          "description": "There's no shortage of beauty in Planarcadia, so it's another day of being the \"eyes\" that discover beauty! — A wispae insisting on building its aesthetic sense daily Today's aesthetic appreciation starts now!",
+          "created_at": 1797652806,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/7c474701716faf4a45f340ca739f24d8_3220324135550708207.jpg",
+          "url": "https://www.hoyolab.com/article/47867689",
+          "type": "info"
         },
         {
           "id": "47867192",
@@ -1442,15 +1451,6 @@
           "created_at": 1796993706,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
           "url": "https://www.hoyolab.com/article/47759010",
-          "type": "info"
-        },
-        {
-          "id": "47758947",
-          "title": "Innominate Negative | Obsidian",
-          "description": "A haughty sanguivore shall sip upon the greed of all living beings. Welcome to Terra Innominata.",
-          "created_at": 1796993406,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de258c5b2b68c2b0c7cd9ceccea8717d_8487009562734361363.png",
-          "url": "https://www.hoyolab.com/article/47758947",
           "type": "info"
         }
       ]
