@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T09:43:03Z",
+  "updatedAt": "2026-12-19T22:38:28Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-14T10:20:02Z",
-      "lastSuccess": "2026-12-14T10:20:02Z",
+      "checkedAt": "2026-12-19T22:38:25Z",
+      "lastSuccess": "2026-12-19T22:38:25Z",
       "error": null,
       "data": {
         "events": [
@@ -740,6 +740,37 @@
         ],
         "challenges": [
           {
+            "id": 11,
+            "name": "Hidden Stage",
+            "type_name": "ChallengeTypePeak",
+            "start_time": 1794351600,
+            "end_time": 1797976800,
+            "rewards": [
+              {
+                "id": 263,
+                "name": "Lone Stardust",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c2f8c8a4b9606a3138aa08cbe11dec34.png",
+                "rarity": "5",
+                "amount": 1200
+              },
+              {
+                "id": 239,
+                "name": "Interference Key",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef800305efa812044c827de53932935.png",
+                "rarity": "5",
+                "amount": 1
+              },
+              {
+                "id": 236,
+                "name": "Self-Modeling Resin",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png",
+                "rarity": "5",
+                "amount": 3
+              }
+            ],
+            "special_reward": null
+          },
+          {
             "id": 1037,
             "name": "Echo of Darkness",
             "type_name": "ChallengeTypeChasm",
@@ -933,37 +964,6 @@
               "rarity": "5",
               "amount": 900
             }
-          },
-          {
-            "id": 11,
-            "name": "Hidden Stage",
-            "type_name": "ChallengeTypePeak",
-            "start_time": 1794351600,
-            "end_time": 1797976800,
-            "rewards": [
-              {
-                "id": 263,
-                "name": "Lone Stardust",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c2f8c8a4b9606a3138aa08cbe11dec34.png",
-                "rarity": "5",
-                "amount": 1200
-              },
-              {
-                "id": 239,
-                "name": "Interference Key",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef800305efa812044c827de53932935.png",
-                "rarity": "5",
-                "amount": 1
-              },
-              {
-                "id": 236,
-                "name": "Self-Modeling Resin",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png",
-                "rarity": "5",
-                "amount": 3
-              }
-            ],
-            "special_reward": null
           }
         ]
       }
