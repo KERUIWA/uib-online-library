@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T22:38:28Z",
+  "updatedAt": "2026-12-20T07:17:47Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-19T09:43:03Z",
-      "lastSuccess": "2026-12-19T09:43:03Z",
+      "checkedAt": "2026-12-20T07:17:47Z",
+      "lastSuccess": "2026-12-20T07:17:47Z",
       "error": null,
       "data": [
         {
@@ -1319,6 +1319,15 @@
           "type": "event"
         },
         {
+          "id": "47881217",
+          "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+          "description": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: Ellen — Giselle Fernandez Astra Yao — Molly Zhang / Song Vocals: 于梓贝 Aeon ★ Aha — Amber Lee Connors Yao Guang — Ari Thrash Pom-Pom — Christine Sposato",
+          "created_at": 1797739204,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
+          "url": "https://www.hoyolab.com/article/47881217",
+          "type": "info"
+        },
+        {
           "id": "47867689",
           "title": "Planarcadia \"Beauty\" Accumulation (99/100)",
           "description": "There's no shortage of beauty in Planarcadia, so it's another day of being the \"eyes\" that discover beauty! — A wispae insisting on building its aesthetic sense daily Today's aesthetic appreciation starts now!",
@@ -1442,15 +1451,6 @@
           "created_at": 1796994006,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/d34b542210cae93fdd70196a71665ace_7008240095301975121.png",
           "url": "https://www.hoyolab.com/article/47759078",
-          "type": "info"
-        },
-        {
-          "id": "47759010",
-          "title": "Innominate Negative | Xuan Quan",
-          "description": "The Vidyadhara General shall stir the Myriads that encompass all things. Welcome to Terra Innominata.",
-          "created_at": 1796993706,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ca0cfffece4bb9e286e494fb24e7872b_2310008069650808033.png",
-          "url": "https://www.hoyolab.com/article/47759010",
           "type": "info"
         }
       ]
