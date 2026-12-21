@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T07:17:47Z",
+  "updatedAt": "2026-12-21T06:36:52Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,10 +1071,28 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-20T07:17:47Z",
-      "lastSuccess": "2026-12-20T07:17:47Z",
+      "checkedAt": "2026-12-21T06:36:52Z",
+      "lastSuccess": "2026-12-21T06:36:52Z",
       "error": null,
       "data": [
+        {
+          "id": "47893861",
+          "title": "Version 4.8 Update and Maintenance Notice",
+          "description": "Hello, Trailblazers! The Version 4.8 pre-installation will begin at 2026/12/21 14:00 (UTC+8). Trailblazers can download some resources in advance, allowing for faster game access after the version update maintenance is complete. Additionally, the Express Crew will conduct version update maintenance on 2026/12/23 06:00 (UTC+8). After maintenance, the game will be updated to Version 4.8 \"Traveler from the Film Reel.\" During the maintenance, Trailblazers will not be able to log in to the game. Please note the maintenance schedule and plan your gaming time accordingly. The game client must be updated after the maintenance. Due to the large size of the new game resources, we recommended Trailblazers to use a Wi-Fi connection to download the update. ▌ Update Time",
+          "created_at": 1797832807,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/cf2dbfab0f9bbdd1b87fff2b5370cc7f_2968583733037438888.png",
+          "url": "https://www.hoyolab.com/article/47893861",
+          "type": "notice"
+        },
+        {
+          "id": "47892678",
+          "title": "\"Traveler from the Film Reel\" Mission Description",
+          "description": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... ▌Availability Permanently available after the Version 4.8 update on 2026/12/23 ▌Unlock Requirement",
+          "created_at": 1797822004,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/58389e7fe806b188defd55552c3624fc_5741823040771104350.png",
+          "url": "https://www.hoyolab.com/article/47892678",
+          "type": "notice"
+        },
         {
           "id": "47868266",
           "title": "Version 4.8 \"Nameless Honor\" Update",
@@ -1190,24 +1208,6 @@
           "created_at": 1794024306,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/06/68fd9ce3c1468e22ef6a797def913917_3276151572975679299.png",
           "url": "https://www.hoyolab.com/article/47351677",
-          "type": "notice"
-        },
-        {
-          "id": "47271769",
-          "title": "A brand-new season of \"Currency Wars: Voyage Into the Canvas\" is here!",
-          "description": "After the Version 4.7 update on 2026/11/11, the IPC officially partners up with the copyright holders of The Fluffy comics to launch a brand-new season, \"Currency Wars: Voyage Into the Canvas\"! Play to obtain Stellar Jade ×4,000, Variable Dice ×2, Self-Modeling Resin ×2, Tracks of Destiny ×3, and other rewards! The new season brings a massive update, featuring the brand-new seasonal gameplay, \"Escapade\" and \"Plot Armor.\" Meanwhile, Bonds have been completely revamped. Employee Bonds, costs, on/off-field positioning, and Character Empowerments have all been fully reworked. Brand-new equipment, Investment Environments, and strategies also await your selection. Come and experience a different gameplay strategy! ▌New Season Availability",
-          "created_at": 1793505605,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/30/f7d1bb8a55c2eb319155eb5b3c405153_2429655916980457886.png",
-          "url": "https://www.hoyolab.com/article/47271769",
-          "type": "notice"
-        },
-        {
-          "id": "47252649",
-          "title": "Version 4.7 Store Update",
-          "description": "Hello, Trailblazers! After the Version 4.7 update on 2026/11/11, value packs will be available for a limited time! Consume Star Rail Special Passes or consume Stellar Jades in \"Phantasia Showstage\" to participate in the outfit draw event to obtain Resonance for claiming Affinitive Eidolons. In addition, Trailblaze Fashion and more will be added to the \"Gift of Stardust\" Exchange Shop! ▌Limited-Time Pack \"Special Ticket\"",
-          "created_at": 1793364904,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/10/30/0b3e7a986a821b4e34e9875ba053239a_2747945596507353206.png",
-          "url": "https://www.hoyolab.com/article/47252649",
           "type": "notice"
         },
         {
