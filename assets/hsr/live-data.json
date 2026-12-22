@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T04:40:14Z",
+  "updatedAt": "2026-12-22T12:15:59Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,10 +1071,19 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-22T04:40:14Z",
-      "lastSuccess": "2026-12-22T04:40:14Z",
+      "checkedAt": "2026-12-22T12:15:59Z",
+      "lastSuccess": "2026-12-22T12:15:59Z",
       "error": null,
       "data": [
+        {
+          "id": "47904098",
+          "title": "Version 4.8 Event Warp: Phase I",
+          "description": "Hello, Trailblazers! The drop rates of the Zenless Zone Zero limited 5-star collaboration characters Ellen (Destruction: Ice) and Astra Yao (Harmony: Quantum), and the limited 5-star Light Cones \"No Shifts on Rainy Days (Destruction)\" and \"Shine Bright Like Her (Harmony),\" will be boosted for a limited time. The drop rates of the 4-star characters Natasha (Abundance: Physical), Pela (Nihility: Ice), and Hanya (Harmony: Physical), as well as the 4-star Light Cones \"Make the World Clamor (Erudition),\" \"Resolution Shines As Pearls of Sweat (Nihility),\" and \"Concert for Two (Preservation)\" will also be boosted for a limited time. The Warp period is from after the Version 4.8 update on 2026/12/23 – 2027/02/01 03:59 (UTC+8). The limited 5-star character Robin • Summeretto (Remembrance: Wind) and the limited 5-star Light Cone \"Rise and Sing (Remembrance)\" will return. The Warp period is from after the Version 4.8 update on 2026/12/23 – 2027/01/13 11:59 (server time). ※ The 4-star characters and Light Cones with increased drop rates in Phase 1 and Phase 2 of Version 4.8's Event Warps will remain unchanged. ※ For more information, please refer to the in-game notice and Warp screen. ▌\"Let Sleeping Sharks Lie\" and \"Brilliant Fixation: No Shifts on Rainy Days\" Event Warps",
+          "created_at": 1797919208,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/56b9d412494d6261721d3944ecf35406_2413829850831790922.png",
+          "url": "https://www.hoyolab.com/article/47904098",
+          "type": "notice"
+        },
         {
           "id": "47893861",
           "title": "Version 4.8 Update and Maintenance Notice",
@@ -1199,15 +1208,6 @@
           "created_at": 1794200407,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/07/89c496cdc2477fd388495d91a34493a0_6699095977596567875.png",
           "url": "https://www.hoyolab.com/article/47375521",
-          "type": "notice"
-        },
-        {
-          "id": "47351677",
-          "title": "Version 4.7 \"Nameless Honor\" Update",
-          "description": "Hello, Trailblazers! During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny. After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680. In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams, and more!",
-          "created_at": 1794024306,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/06/68fd9ce3c1468e22ef6a797def913917_3276151572975679299.png",
-          "url": "https://www.hoyolab.com/article/47351677",
           "type": "notice"
         },
         {
