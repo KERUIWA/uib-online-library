@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:36:52Z",
+  "updatedAt": "2026-12-22T04:40:14Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -1071,8 +1071,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-21T06:36:52Z",
-      "lastSuccess": "2026-12-21T06:36:52Z",
+      "checkedAt": "2026-12-22T04:40:14Z",
+      "lastSuccess": "2026-12-22T04:40:14Z",
       "error": null,
       "data": [
         {
@@ -1319,6 +1319,15 @@
           "type": "event"
         },
         {
+          "id": "47903289",
+          "title": "Planarcadia Reverie",
+          "description": "A vacation that should've been nothing but relaxing turns into an unforeseen crisis: Wispae sweep across the arcadia, and travelers from afar with their \"en-nah\" companions stumble onto a stage spiraling out of control. A crossover ensemble piece is about to resound...",
+          "created_at": 1797912005,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/56149afcf0c2a76f5658de857c601047_220712377959650644.jpg",
+          "url": "https://www.hoyolab.com/article/47903289",
+          "type": "info"
+        },
+        {
           "id": "47881217",
           "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
           "description": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: Ellen — Giselle Fernandez Astra Yao — Molly Zhang / Song Vocals: 于梓贝 Aeon ★ Aha — Amber Lee Connors Yao Guang — Ari Thrash Pom-Pom — Christine Sposato",
@@ -1442,15 +1451,6 @@
           "created_at": 1796994307,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ed69b04e9bfd060231821253ee74ca99_6968609402833442418.png",
           "url": "https://www.hoyolab.com/article/47759133",
-          "type": "info"
-        },
-        {
-          "id": "47759078",
-          "title": "Innominate Negative | Kafka",
-          "description": "An anonymous old friend shall pluck the fruit of a wish. Welcome to Terra Innominata.",
-          "created_at": 1796994006,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/d34b542210cae93fdd70196a71665ace_7008240095301975121.png",
-          "url": "https://www.hoyolab.com/article/47759078",
           "type": "info"
         }
       ]
