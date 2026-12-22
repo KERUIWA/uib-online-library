@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:15:59Z",
+  "updatedAt": "2026-12-22T19:43:46Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-19T22:38:25Z",
-      "lastSuccess": "2026-12-19T22:38:25Z",
+      "checkedAt": "2026-12-22T19:43:44Z",
+      "lastSuccess": "2026-12-22T19:43:44Z",
       "error": null,
       "data": {
         "events": [
@@ -293,106 +293,6 @@
         ],
         "banners": [
           {
-            "id": 105,
-            "name": "",
-            "version": "4.7",
-            "characters": [
-              {
-                "id": 1511,
-                "name": "Aeon ★ Aha",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
-                "element": "32",
-                "path": "9",
-                "rarity": 5
-              },
-              {
-                "id": 1009,
-                "name": "Asta",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
-                "element": "2",
-                "path": "4",
-                "rarity": 4
-              },
-              {
-                "id": 1110,
-                "name": "Lynx",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
-                "element": "32",
-                "path": "7",
-                "rarity": 4
-              },
-              {
-                "id": 1207,
-                "name": "Yukong",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
-                "element": "64",
-                "path": "4",
-                "rarity": 4
-              }
-            ],
-            "light_cones": [],
-            "start_time": 1794362400,
-            "end_time": 1797948000
-          },
-          {
-            "id": 102,
-            "name": "",
-            "version": "4.7",
-            "characters": [
-              {
-                "id": 1308,
-                "name": "Acheron",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c071bbe4c455985e206fa702b6a56723.png",
-                "element": "8",
-                "path": "5",
-                "rarity": 5
-              },
-              {
-                "id": 1213,
-                "name": "Dan Heng • Imbibitor Lunae",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d80986246f00f89f2a2407f5da4be04.png",
-                "element": "64",
-                "path": "1",
-                "rarity": 5
-              },
-              {
-                "id": 1204,
-                "name": "Jing Yuan",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/48100fa519fabfee8fab7b836e27f128.png",
-                "element": "8",
-                "path": "3",
-                "rarity": 5
-              },
-              {
-                "id": 1009,
-                "name": "Asta",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
-                "element": "2",
-                "path": "4",
-                "rarity": 4
-              },
-              {
-                "id": 1110,
-                "name": "Lynx",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
-                "element": "32",
-                "path": "7",
-                "rarity": 4
-              },
-              {
-                "id": 1207,
-                "name": "Yukong",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
-                "element": "64",
-                "path": "4",
-                "rarity": 4
-              }
-            ],
-            "light_cones": [],
-            "start_time": 1796209200,
-            "end_time": 1797948000
-          },
-          {
             "id": 108,
             "name": "",
             "version": "4.8",
@@ -525,96 +425,6 @@
             "light_cones": [],
             "start_time": 1799838000,
             "end_time": 1801425540
-          },
-          {
-            "id": 106,
-            "name": "",
-            "version": "4.7",
-            "characters": [],
-            "light_cones": [
-              {
-                "id": 23065,
-                "name": "Upon the First Echo of \"Aha\"",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/51fdfae17038d54f46df6b6b15c4aa9c.png",
-                "path": "9",
-                "rarity": 5
-              },
-              {
-                "id": 21016,
-                "name": "Trend of the Universal Market",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/25899fdae555d7010e1b48e30dcf9578.png",
-                "path": "6",
-                "rarity": 4
-              },
-              {
-                "id": 21020,
-                "name": "Geniuses' Repose",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png",
-                "path": "3",
-                "rarity": 4
-              },
-              {
-                "id": 21047,
-                "name": "Shadowed by Night",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59d7499623af58d53f5ea7240e8d57e8.png",
-                "path": "2",
-                "rarity": 4
-              }
-            ],
-            "start_time": 1794362400,
-            "end_time": 1797948000
-          },
-          {
-            "id": 104,
-            "name": "",
-            "version": "4.7",
-            "characters": [],
-            "light_cones": [
-              {
-                "id": 23024,
-                "name": "Along the Passing Shore",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8174bc61c339e3283d6d313144cc2cf.png",
-                "path": "5",
-                "rarity": 5
-              },
-              {
-                "id": 23015,
-                "name": "Brighter Than the Sun",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/23e12d71d0f1c60956189af9292dae6c.png",
-                "path": "1",
-                "rarity": 5
-              },
-              {
-                "id": 23010,
-                "name": "Before Dawn",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bf84b42bbe169fc7f3d953b10191356.png",
-                "path": "3",
-                "rarity": 5
-              },
-              {
-                "id": 21016,
-                "name": "Trend of the Universal Market",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/25899fdae555d7010e1b48e30dcf9578.png",
-                "path": "6",
-                "rarity": 4
-              },
-              {
-                "id": 21020,
-                "name": "Geniuses' Repose",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png",
-                "path": "3",
-                "rarity": 4
-              },
-              {
-                "id": 21047,
-                "name": "Shadowed by Night",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59d7499623af58d53f5ea7240e8d57e8.png",
-                "path": "2",
-                "rarity": 4
-              }
-            ],
-            "start_time": 1796209200,
-            "end_time": 1797948000
           },
           {
             "id": 110,
