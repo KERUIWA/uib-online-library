@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T05:09:13Z",
+  "updatedAt": "2026-12-23T12:49:24Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -998,8 +998,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-23T05:09:13Z",
-      "lastSuccess": "2026-12-23T05:09:13Z",
+      "checkedAt": "2026-12-23T12:49:24Z",
+      "lastSuccess": "2026-12-23T12:49:24Z",
       "error": null,
       "data": [
         {
@@ -1237,6 +1237,24 @@
           "type": "event"
         },
         {
+          "id": "47915375",
+          "title": "Project Astro-Warp Beta Sign-Up Reminder",
+          "description": "The Honkai: Star Rail Project Astro-Warp is about to begin a new round of small-scale full-wipe confidential beta testing. Trailblazers who have successfully signed up before 2026/12/28 09:59 (UTC+8) have a chance to be selected for this round of testing.",
+          "created_at": 1798009203,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/addec2d24a1f50df8d94fec2c70705f1_4269866819100828336.png",
+          "url": "https://www.hoyolab.com/article/47915375",
+          "type": "info"
+        },
+        {
+          "id": "47914862",
+          "title": "Discord \"Account Linking Check-In Event\" Reminder",
+          "description": "Dear Trailblazers, With the release of Version 4.8 \"Traveler from the Film Reel,\" the Discord \"Account Linking Check-In\" event has been updated with a brand-new batch of redemption codes! Link your Discord account and check in via the Astral Express bot on the official Discord server to claim 30 Stellar Jades!",
+          "created_at": 1798005904,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/b97f9f4e6eb3a0378be6773d17b28c9f_8546342982580201048.png",
+          "url": "https://www.hoyolab.com/article/47914862",
+          "type": "info"
+        },
+        {
           "id": "47913650",
           "title": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
           "description": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival...",
@@ -1351,24 +1369,6 @@
           "created_at": 1797051606,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/db42ef81da9b9f0ab014d09ec568083a_3820736633719163803.png",
           "url": "https://www.hoyolab.com/article/47766653",
-          "type": "info"
-        },
-        {
-          "id": "47766117",
-          "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
-          "description": "\"It's been a while. Now that I've claimed the Glamoth legacy from Terra Innominata, I can finally meet you in the sunlight. Just an ordinary girl, getting to know you all over again. This time, I want to write Firefly's story not as a Stellaron Hunter or the Glamoth Empress, but on my own terms.\"",
-          "created_at": 1797048006,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/c3f6068de75c2d1fb015e2adec8e4249_787842982423419897.png",
-          "url": "https://www.hoyolab.com/article/47766117",
-          "type": "info"
-        },
-        {
-          "id": "47759282",
-          "title": "\"Reward Event\" Let's Chat About Terra Innominata! New World Discussion Event",
-          "description": "▌Event Introduction Participate in the discussion & share your thoughts on \"Terra Innominata\" for a chance to win a $25 gift card! - Which of the new characters are you looking forward to the most?",
-          "created_at": 1796994907,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/9e5c7c1994a2bcde4fba74f01a66c80e_2611358806050966692.png",
-          "url": "https://www.hoyolab.com/article/47759282",
           "type": "info"
         }
       ]
