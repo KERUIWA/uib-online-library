@@ -1,296 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:43:46Z",
+  "updatedAt": "2026-12-23T00:00:14Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-22T19:43:44Z",
-      "lastSuccess": "2026-12-22T19:43:44Z",
+      "checkedAt": "2026-12-23T00:00:13Z",
+      "lastSuccess": "2026-12-23T00:00:13Z",
       "error": null,
       "data": {
-        "events": [
-          {
-            "id": 293,
-            "name": "Aha Reckons You Need This",
-            "description": "",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/92/Event_Aha_Reckons_You_Need_This.png/revision/latest?cb=20261111055513",
-            "type_name": "ActivityTypeSign",
-            "start_time": 1794351600,
-            "end_time": 1797976740,
-            "rewards": [
-              {
-                "id": 102,
-                "name": "Star Rail Special Pass",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3424b76ffd1d245c9191272593339e7a.png",
-                "rarity": "5",
-                "amount": 20
-              }
-            ],
-            "special_reward": {
-              "id": 102,
-              "name": "Star Rail Special Pass",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3424b76ffd1d245c9191272593339e7a.png",
-              "rarity": "5",
-              "amount": 20
-            }
-          },
-          {
-            "id": 292,
-            "name": "Magic Invitation",
-            "description": "",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest?cb=20261111055532",
-            "type_name": "ActivityTypeOther",
-            "start_time": 1794351600,
-            "end_time": 1797976740,
-            "rewards": [
-              {
-                "id": 1308,
-                "name": "Acheron",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5117d1996da6d60397c94506dc1883b8.png",
-                "rarity": "5",
-                "amount": 0
-              },
-              {
-                "id": 1213,
-                "name": "Dan Heng • Imbibitor Lunae",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/99514c9f36815e22bfb84bd0b1c16aa7.png",
-                "rarity": "5",
-                "amount": 0
-              },
-              {
-                "id": 1204,
-                "name": "Jing Yuan",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84dcc6f5544b88198384d527cb2e14e5.png",
-                "rarity": "5",
-                "amount": 0
-              }
-            ],
-            "special_reward": null
-          },
-          {
-            "id": 291,
-            "name": "Affinitive Starveil",
-            "description": "",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/68/Event_Affinitive_Starveil.png/revision/latest?cb=20261111054450",
-            "type_name": "ActivityTypeOther",
-            "start_time": 1794351600,
-            "end_time": 1797976740,
-            "rewards": [
-              {
-                "id": 131308,
-                "name": "Acheron's Affinitive Eidolon",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/663c243bc211c85c474b6eda0025bb6d.png",
-                "rarity": "5",
-                "amount": 0
-              },
-              {
-                "id": 131213,
-                "name": "Dan Heng • Imbibitor Lunae's Affinitive Eidolon",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5f1d57f9724a7408891cb9f8d0388f6.png",
-                "rarity": "5",
-                "amount": 0
-              },
-              {
-                "id": 131204,
-                "name": "Jing Yuan's Affinitive Eidolon",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/52f9f9e0e2ebd66aa1563538beb0e0a1.png",
-                "rarity": "5",
-                "amount": 0
-              }
-            ],
-            "special_reward": null
-          },
-          {
-            "id": 289,
-            "name": "Realm of the Strange",
-            "description": "During the event, successfully challenge Caverns of Corrosion to earn double rewards.",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/fa/Event_Realm_of_the_Strange.png/revision/latest?cb=20260726044507",
-            "type_name": "ActivityTypeDouble",
-            "start_time": 1796958000,
-            "end_time": 1797969599,
-            "rewards": [],
-            "special_reward": null
-          },
-          {
-            "id": 295,
-            "name": "The Fluffy Movie: Overheated",
-            "description": "Finish <i>Fluffy Across the Blue</i> with an unsatisfactory ending? Sorry, but the greatest and most responsible comic artist, Blurry_QR_Colt, could never do such a thing. In fact, she's even going to draw a gourmet theatrical version! She has left behind an inheritance waiting to be claimed. To get your hands on it, you'll have to first finish this masterpiece. However, \"drawing\" comics isn't as simple as you think...",
-            "image_url": null,
-            "type_name": "ActivityTypeOther",
-            "start_time": 1794193200,
-            "end_time": 1797969599,
-            "rewards": [
-              {
-                "id": 236,
-                "name": "Self-Modeling Resin",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png",
-                "rarity": "5",
-                "amount": 1
-              },
-              {
-                "id": 241,
-                "name": "Tracks of Destiny",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fed0e3a332401dcf18f9989667a5a2d8.png",
-                "rarity": "5",
-                "amount": 2
-              },
-              {
-                "id": 1,
-                "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-                "rarity": "5",
-                "amount": 1200
-              },
-              {
-                "id": 220013,
-                "name": "Cooking Master",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1cdd1e471c4fc1c55bb4e255a75b8694.png",
-                "rarity": "4",
-                "amount": 0
-              },
-              {
-                "id": 213,
-                "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
-                "rarity": "4",
-                "amount": 0
-              },
-              {
-                "id": 223,
-                "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
-                "rarity": "4",
-                "amount": 0
-              },
-              {
-                "id": 233,
-                "name": "Lost Crystal",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
-                "rarity": "4",
-                "amount": 0
-              },
-              {
-                "id": 110262,
-                "name": "<i>The Fluffy</i> Serialization Memorial Issue",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7e78377ee6edafe2a7f0d06990b0567.png",
-                "rarity": "3",
-                "amount": 0
-              },
-              {
-                "id": 2,
-                "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
-                "rarity": "3",
-                "amount": 0
-              }
-            ],
-            "special_reward": {
-              "id": 1,
-              "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-              "rarity": "5",
-              "amount": 1200
-            }
-          },
-          {
-            "id": 294,
-            "name": "Interastral Peace Gala: Road to Fame",
-            "description": "Want to become the star of the show? Step onto the stage, take down your rivals, and win cheers and applause with your brilliance!",
-            "image_url": null,
-            "type_name": "ActivityTypeOther",
-            "start_time": 1794351600,
-            "end_time": 1797969599,
-            "rewards": [
-              {
-                "id": 241,
-                "name": "Tracks of Destiny",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fed0e3a332401dcf18f9989667a5a2d8.png",
-                "rarity": "5",
-                "amount": 1
-              },
-              {
-                "id": 1,
-                "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-                "rarity": "5",
-                "amount": 500
-              },
-              {
-                "id": 235,
-                "name": "Relic Remains",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89a6b0a21f470d3abda1532d755319f3.png",
-                "rarity": "5",
-                "amount": 0
-              },
-              {
-                "id": 213,
-                "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
-                "rarity": "4",
-                "amount": 0
-              },
-              {
-                "id": 223,
-                "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
-                "rarity": "4",
-                "amount": 0
-              },
-              {
-                "id": 232,
-                "name": "Lost Gold Fragment",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5d456a3e8dda6982c06a255b0ee444bc.png",
-                "rarity": "3",
-                "amount": 0
-              },
-              {
-                "id": 2,
-                "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
-                "rarity": "3",
-                "amount": 0
-              }
-            ],
-            "special_reward": {
-              "id": 1,
-              "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
-              "rarity": "5",
-              "amount": 500
-            }
-          },
-          {
-            "id": 296,
-            "name": "Relic Recon",
-            "description": "",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/ec/Event_Relic_Recon.png/revision/latest?cb=20251105025213",
-            "type_name": "ActivityTypeOther",
-            "start_time": 1794193200,
-            "end_time": 1797969599,
-            "rewards": [],
-            "special_reward": null
-          },
-          {
-            "id": 7,
-            "name": "Stellar Companions",
-            "description": "",
-            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/60/Event_Stellar_Companions_2025-04-09.png/revision/latest?cb=20250409032926",
-            "type_name": "ActivityTypeOther",
-            "start_time": 1794351600,
-            "end_time": 1797976800,
-            "rewards": [
-              {
-                "id": 281,
-                "name": "Golden Companion Spirit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d2fe7069533cd3d200a258e281ef2e87.png",
-                "rarity": "5",
-                "amount": 0
-              }
-            ],
-            "special_reward": null
-          }
-        ],
+        "events": [],
         "banners": [
           {
             "id": 108,
@@ -549,37 +268,6 @@
           }
         ],
         "challenges": [
-          {
-            "id": 11,
-            "name": "Hidden Stage",
-            "type_name": "ChallengeTypePeak",
-            "start_time": 1794351600,
-            "end_time": 1797976800,
-            "rewards": [
-              {
-                "id": 263,
-                "name": "Lone Stardust",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c2f8c8a4b9606a3138aa08cbe11dec34.png",
-                "rarity": "5",
-                "amount": 1200
-              },
-              {
-                "id": 239,
-                "name": "Interference Key",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef800305efa812044c827de53932935.png",
-                "rarity": "5",
-                "amount": 1
-              },
-              {
-                "id": 236,
-                "name": "Self-Modeling Resin",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png",
-                "rarity": "5",
-                "amount": 3
-              }
-            ],
-            "special_reward": null
-          },
           {
             "id": 1037,
             "name": "Echo of Darkness",
@@ -881,10 +569,19 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-22T12:15:59Z",
-      "lastSuccess": "2026-12-22T12:15:59Z",
+      "checkedAt": "2026-12-23T00:00:14Z",
+      "lastSuccess": "2026-12-23T00:00:14Z",
       "error": null,
       "data": [
+        {
+          "id": "47911800",
+          "title": "Version 4.8 \"Traveler from the Film Reel\" Update Details",
+          "description": "The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival... Hello, Trailblazers! Welcome to Version 4.8 \"Traveler from the Film Reel\"!",
+          "created_at": 1797980406,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/3d3b79db89c169194df3a1f09300ac32_1554372911013228531.png",
+          "url": "https://www.hoyolab.com/article/47911800",
+          "type": "notice"
+        },
         {
           "id": "47904098",
           "title": "Version 4.8 Event Warp: Phase I",
@@ -1009,15 +706,6 @@
           "created_at": 1794201307,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/07/72b0bd724e02cbb95cf3670810a3b6e4_4022170654524224771.png",
           "url": "https://www.hoyolab.com/article/47375599",
-          "type": "notice"
-        },
-        {
-          "id": "47375521",
-          "title": "\"Now, Lay Laughter to All Stars\" Mission Description",
-          "description": "In the maddening silence, a voice said: \"Laugh, and let THEM hear your existence.\" And thus, the stars were silent no more, pouring all their radiance into a single burst of laughter. ▌Availability",
-          "created_at": 1794200407,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/07/89c496cdc2477fd388495d91a34493a0_6699095977596567875.png",
-          "url": "https://www.hoyolab.com/article/47375521",
           "type": "notice"
         },
         {
