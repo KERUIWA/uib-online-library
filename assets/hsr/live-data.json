@@ -1,66 +1,219 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T00:00:14Z",
+  "updatedAt": "2026-12-23T05:09:13Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-23T00:00:13Z",
-      "lastSuccess": "2026-12-23T00:00:13Z",
+      "checkedAt": "2026-12-23T05:09:09Z",
+      "lastSuccess": "2026-12-23T05:09:09Z",
       "error": null,
       "data": {
-        "events": [],
-        "banners": [
+        "events": [
           {
-            "id": 108,
-            "name": "",
-            "version": "4.8",
-            "characters": [
+            "id": 305,
+            "name": "Gift of Odyssey",
+            "description": "",
+            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/86/Event_Gift_of_Odyssey_2023-06-07.png/revision/latest?cb=20240608125724",
+            "type_name": "ActivityTypeSign",
+            "start_time": 1797908400,
+            "end_time": 1801364399,
+            "rewards": [
               {
-                "id": 1514,
-                "name": "Ellen",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/c5b076a785620b7604fb3969d42006ab.png",
-                "element": "4",
-                "path": "1",
-                "rarity": 5
+                "id": 102,
+                "name": "Star Rail Special Pass",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0a5998115456933a6ab7cf63783a6ea9.png",
+                "rarity": "5",
+                "amount": 10
               },
               {
-                "id": 1515,
-                "name": "Astra Yao",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/1869d9fe44673dd2f6f0135a658a8023.png",
-                "element": "32",
-                "path": "4",
-                "rarity": 5
-              },
-              {
-                "id": 1105,
-                "name": "Natasha",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
-                "element": "1",
-                "path": "7",
-                "rarity": 4
-              },
-              {
-                "id": 1106,
-                "name": "Pela",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
-                "element": "4",
-                "path": "5",
-                "rarity": 4
-              },
-              {
-                "id": 1215,
-                "name": "Hanya",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
-                "element": "1",
-                "path": "4",
-                "rarity": 4
+                "id": 251006,
+                "name": "Eous",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/a927ddb6489d209cb5fa18a71d0b92d1.png",
+                "rarity": "5",
+                "amount": 0
               }
             ],
-            "light_cones": [],
-            "start_time": 1797991200,
-            "end_time": 1801425540
+            "special_reward": {
+              "id": 102,
+              "name": "Star Rail Special Pass",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0a5998115456933a6ab7cf63783a6ea9.png",
+              "rarity": "5",
+              "amount": 10
+            }
           },
+          {
+            "id": 306,
+            "name": "Planarcadia Reverie",
+            "description": "A vacation that should've been nothing but relaxing turns into an unforeseen crisis: Wispae sweep across the arcadia, and travelers from afar with their \"en-nah\" companions stumble onto a stage spiraling out of control. A crossover ensemble piece is about to resound...",
+            "image_url": null,
+            "type_name": "ActivityTypeOther",
+            "start_time": 1797822000,
+            "end_time": 1801425599,
+            "rewards": [
+              {
+                "id": 236,
+                "name": "Self-Modeling Resin",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/16a344131c96ab60cba1c8173b077eef.png",
+                "rarity": "5",
+                "amount": 1
+              },
+              {
+                "id": 241,
+                "name": "Tracks of Destiny",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/91cd3c640d5b883ae920b0adfd11b5b0.png",
+                "rarity": "5",
+                "amount": 2
+              },
+              {
+                "id": 1,
+                "name": "Stellar Jade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+                "rarity": "5",
+                "amount": 1360
+              },
+              {
+                "id": 227023,
+                "name": "Awesome Jawsome",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/702dfe152d522859e4acf216b095d6a7.png",
+                "rarity": "5",
+                "amount": 0
+              },
+              {
+                "id": 213,
+                "name": "Traveler's Guide",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
+                "rarity": "4",
+                "amount": 0
+              },
+              {
+                "id": 223,
+                "name": "Refined Aether",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
+                "rarity": "4",
+                "amount": 0
+              },
+              {
+                "id": 233,
+                "name": "Lost Crystal",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
+                "rarity": "4",
+                "amount": 0
+              },
+              {
+                "id": 110112,
+                "name": "Lifeless Blade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7e5fbb95031dc031630f5231487426df.png",
+                "rarity": "3",
+                "amount": 0
+              },
+              {
+                "id": 2,
+                "name": "Credit",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
+                "rarity": "3",
+                "amount": 0
+              }
+            ],
+            "special_reward": {
+              "id": 1,
+              "name": "Stellar Jade",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+              "rarity": "5",
+              "amount": 1360
+            }
+          },
+          {
+            "id": 304,
+            "name": "Planar Fissure",
+            "description": "During the event, successfully challenge Simulated Universe or Divergent Universe to earn double Planar Ornaments rewards.",
+            "image_url": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest?cb=20260726044453",
+            "type_name": "ActivityTypeDouble",
+            "start_time": 1799031600,
+            "end_time": 1800241199,
+            "rewards": [],
+            "special_reward": null
+          },
+          {
+            "id": 303,
+            "name": "Containment Starts With a Roll",
+            "description": "Numerous items have vanished from the ASC Center, and the culprit is actually an ordinary-looking cardboard box? Rely on your masterful dice skills to complete the containment assignment!",
+            "image_url": null,
+            "type_name": "ActivityTypeOther",
+            "start_time": 1799838000,
+            "end_time": 1801425599,
+            "rewards": [
+              {
+                "id": 241,
+                "name": "Tracks of Destiny",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/91cd3c640d5b883ae920b0adfd11b5b0.png",
+                "rarity": "5",
+                "amount": 1
+              },
+              {
+                "id": 1,
+                "name": "Stellar Jade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+                "rarity": "5",
+                "amount": 500
+              },
+              {
+                "id": 213,
+                "name": "Traveler's Guide",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
+                "rarity": "4",
+                "amount": 0
+              },
+              {
+                "id": 223,
+                "name": "Refined Aether",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
+                "rarity": "4",
+                "amount": 0
+              },
+              {
+                "id": 233,
+                "name": "Lost Crystal",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
+                "rarity": "4",
+                "amount": 0
+              },
+              {
+                "id": 110112,
+                "name": "Lifeless Blade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7e5fbb95031dc031630f5231487426df.png",
+                "rarity": "3",
+                "amount": 0
+              },
+              {
+                "id": 2,
+                "name": "Credit",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
+                "rarity": "3",
+                "amount": 0
+              }
+            ],
+            "special_reward": {
+              "id": 1,
+              "name": "Stellar Jade",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+              "rarity": "5",
+              "amount": 500
+            }
+          },
+          {
+            "id": 307,
+            "name": "Ready to Move Out",
+            "description": "The door to a new world slowly opens... Challenge designated stages for a limited time to get early access to some Version 5.0 Relics and character building materials. Gear up to face the challenges ahead.",
+            "image_url": null,
+            "type_name": "ActivityTypeOther",
+            "start_time": 1800448200,
+            "end_time": 1801425599,
+            "rewards": [],
+            "special_reward": null
+          }
+        ],
+        "banners": [
           {
             "id": 107,
             "name": "",
@@ -69,7 +222,7 @@
               {
                 "id": 1512,
                 "name": "Robin • Summeretto",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2d13861c3cb9eb35d16fa3f0e5bb393c.png",
                 "element": "16",
                 "path": "8",
                 "rarity": 5
@@ -77,7 +230,7 @@
               {
                 "id": 1105,
                 "name": "Natasha",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/560c93dfbc3c1bc4947d1faa5130524c.png",
                 "element": "1",
                 "path": "7",
                 "rarity": 4
@@ -85,7 +238,7 @@
               {
                 "id": 1106,
                 "name": "Pela",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/096a87b2f5a5f1245655c5699a910696.png",
                 "element": "4",
                 "path": "5",
                 "rarity": 4
@@ -93,7 +246,7 @@
               {
                 "id": 1215,
                 "name": "Hanya",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/8db654490a876975464b45cc3f157513.png",
                 "element": "1",
                 "path": "4",
                 "rarity": 4
@@ -104,22 +257,30 @@
             "end_time": 1799837940
           },
           {
-            "id": 111,
+            "id": 108,
             "name": "",
             "version": "4.8",
             "characters": [
               {
-                "id": 1513,
-                "name": "Aventurine • Waveflair",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+                "id": 1514,
+                "name": "Ellen",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e57eb21743fda51a86a4c91b3a6866d1.png",
+                "element": "4",
+                "path": "1",
+                "rarity": 5
+              },
+              {
+                "id": 1515,
+                "name": "Astra Yao",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/cbf0f6b27c4fd919f00244512c1c74f4.png",
                 "element": "32",
-                "path": "9",
+                "path": "4",
                 "rarity": 5
               },
               {
                 "id": 1105,
                 "name": "Natasha",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/560c93dfbc3c1bc4947d1faa5130524c.png",
                 "element": "1",
                 "path": "7",
                 "rarity": 4
@@ -127,7 +288,7 @@
               {
                 "id": 1106,
                 "name": "Pela",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/096a87b2f5a5f1245655c5699a910696.png",
                 "element": "4",
                 "path": "5",
                 "rarity": 4
@@ -135,7 +296,49 @@
               {
                 "id": 1215,
                 "name": "Hanya",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/8db654490a876975464b45cc3f157513.png",
+                "element": "1",
+                "path": "4",
+                "rarity": 4
+              }
+            ],
+            "light_cones": [],
+            "start_time": 1797991200,
+            "end_time": 1801425540
+          },
+          {
+            "id": 111,
+            "name": "",
+            "version": "4.8",
+            "characters": [
+              {
+                "id": 1513,
+                "name": "Aventurine • Waveflair",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e00cd9e8aca798745e6d4bb94cbb8297.png",
+                "element": "32",
+                "path": "9",
+                "rarity": 5
+              },
+              {
+                "id": 1105,
+                "name": "Natasha",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/560c93dfbc3c1bc4947d1faa5130524c.png",
+                "element": "1",
+                "path": "7",
+                "rarity": 4
+              },
+              {
+                "id": 1106,
+                "name": "Pela",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/096a87b2f5a5f1245655c5699a910696.png",
+                "element": "4",
+                "path": "5",
+                "rarity": 4
+              },
+              {
+                "id": 1215,
+                "name": "Hanya",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/8db654490a876975464b45cc3f157513.png",
                 "element": "1",
                 "path": "4",
                 "rarity": 4
@@ -154,28 +357,28 @@
               {
                 "id": 23063,
                 "name": "Rise and Sing",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ae41e7a2e0ed025a4f162c8da96c584.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/750bc27c14ddd0a43b1db985ec9ad8d8.png",
                 "path": "8",
                 "rarity": 5
               },
               {
                 "id": 21013,
                 "name": "Make the World Clamor",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/12e78cdc8b87f35443da16a421aa67af.png",
                 "path": "3",
                 "rarity": 4
               },
               {
                 "id": 21015,
                 "name": "Resolution Shines As Pearls of Sweat",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/186e02e6fb38db91f9383bc96659c7fb.png",
                 "path": "5",
                 "rarity": 4
               },
               {
                 "id": 21043,
                 "name": "Concert for Two",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ed7ab0d489d096563bf110ad92dddc64.png",
                 "path": "6",
                 "rarity": 4
               }
@@ -192,35 +395,35 @@
               {
                 "id": 23066,
                 "name": "No Shifts on Rainy Days",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/0b2e08f6e3d8c55ac69becd6679c21be.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e6f8e378aed8e89fbb7cd88b395cbf49.png",
                 "path": "1",
                 "rarity": 5
               },
               {
                 "id": 23067,
                 "name": "Shine Bright Like Her",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/d419a394cf6f45cc71f2927ee539ce43.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/68f33f79854581e761f202f63251cfd8.png",
                 "path": "4",
                 "rarity": 5
               },
               {
                 "id": 21013,
                 "name": "Make the World Clamor",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/12e78cdc8b87f35443da16a421aa67af.png",
                 "path": "3",
                 "rarity": 4
               },
               {
                 "id": 21015,
                 "name": "Resolution Shines As Pearls of Sweat",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/186e02e6fb38db91f9383bc96659c7fb.png",
                 "path": "5",
                 "rarity": 4
               },
               {
                 "id": 21043,
                 "name": "Concert for Two",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ed7ab0d489d096563bf110ad92dddc64.png",
                 "path": "6",
                 "rarity": 4
               }
@@ -237,28 +440,28 @@
               {
                 "id": 23064,
                 "name": "Summer Rides the Surf",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7785430549efc872c80eaf92c36b674.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ab0fd20bad13f903793e84323a7da935.png",
                 "path": "9",
                 "rarity": 5
               },
               {
                 "id": 21013,
                 "name": "Make the World Clamor",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/12e78cdc8b87f35443da16a421aa67af.png",
                 "path": "3",
                 "rarity": 4
               },
               {
                 "id": 21015,
                 "name": "Resolution Shines As Pearls of Sweat",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/186e02e6fb38db91f9383bc96659c7fb.png",
                 "path": "5",
                 "rarity": 4
               },
               {
                 "id": 21043,
                 "name": "Concert for Two",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ed7ab0d489d096563bf110ad92dddc64.png",
                 "path": "6",
                 "rarity": 4
               }
@@ -269,6 +472,37 @@
         ],
         "challenges": [
           {
+            "id": 12,
+            "name": "Glee and Gloom",
+            "type_name": "ChallengeTypePeak",
+            "start_time": 1797980400,
+            "end_time": 1801432800,
+            "rewards": [
+              {
+                "id": 263,
+                "name": "Lone Stardust",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/29c9b58c589a52eb8adc0e204df2a362.png",
+                "rarity": "5",
+                "amount": 1200
+              },
+              {
+                "id": 239,
+                "name": "Interference Key",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/a712d1472be4b51768abd063fc7c146d.png",
+                "rarity": "5",
+                "amount": 1
+              },
+              {
+                "id": 236,
+                "name": "Self-Modeling Resin",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/16a344131c96ab60cba1c8173b077eef.png",
+                "rarity": "5",
+                "amount": 3
+              }
+            ],
+            "special_reward": null
+          },
+          {
             "id": 1037,
             "name": "Echo of Darkness",
             "type_name": "ChallengeTypeChasm",
@@ -278,49 +512,49 @@
               {
                 "id": 1,
                 "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
                 "rarity": "5",
                 "amount": 900
               },
               {
                 "id": 262,
                 "name": "Jade Feather",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
                 "rarity": "5",
                 "amount": 600
               },
               {
                 "id": 213,
                 "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
                 "rarity": "4",
                 "amount": 24
               },
               {
                 "id": 223,
                 "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
                 "rarity": "4",
                 "amount": 12
               },
               {
                 "id": 233,
                 "name": "Lost Crystal",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
                 "rarity": "4",
                 "amount": 24
               },
               {
                 "id": 261,
                 "name": "Lucent Afterglow",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
                 "rarity": "4",
                 "amount": 96
               },
               {
                 "id": 2,
                 "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
                 "rarity": "3",
                 "amount": 360000
               }
@@ -328,7 +562,7 @@
             "special_reward": {
               "id": 1,
               "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
               "rarity": "5",
               "amount": 900
             }
@@ -343,49 +577,49 @@
               {
                 "id": 1,
                 "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
                 "rarity": "5",
                 "amount": 900
               },
               {
                 "id": 262,
                 "name": "Jade Feather",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
                 "rarity": "5",
                 "amount": 600
               },
               {
                 "id": 213,
                 "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
                 "rarity": "4",
                 "amount": 24
               },
               {
                 "id": 223,
                 "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
                 "rarity": "4",
                 "amount": 12
               },
               {
                 "id": 233,
                 "name": "Lost Crystal",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
                 "rarity": "4",
                 "amount": 24
               },
               {
                 "id": 261,
                 "name": "Lucent Afterglow",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
                 "rarity": "4",
                 "amount": 96
               },
               {
                 "id": 2,
                 "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
                 "rarity": "3",
                 "amount": 360000
               }
@@ -393,7 +627,7 @@
             "special_reward": {
               "id": 1,
               "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
               "rarity": "5",
               "amount": 900
             }
@@ -408,49 +642,49 @@
               {
                 "id": 1,
                 "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
                 "rarity": "5",
                 "amount": 900
               },
               {
                 "id": 262,
                 "name": "Jade Feather",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
                 "rarity": "5",
                 "amount": 600
               },
               {
                 "id": 213,
                 "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
                 "rarity": "4",
                 "amount": 24
               },
               {
                 "id": 223,
                 "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
                 "rarity": "4",
                 "amount": 12
               },
               {
                 "id": 233,
                 "name": "Lost Crystal",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
                 "rarity": "4",
                 "amount": 24
               },
               {
                 "id": 261,
                 "name": "Lucent Afterglow",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
                 "rarity": "4",
                 "amount": 96
               },
               {
                 "id": 2,
                 "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/11c9d7270b777d04f6242629f0d42000.png",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
                 "rarity": "3",
                 "amount": 360000
               }
@@ -458,7 +692,202 @@
             "special_reward": {
               "id": 1,
               "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f20e21a19e00be6cae368960d6e43f7.png",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+              "rarity": "5",
+              "amount": 900
+            }
+          },
+          {
+            "id": 3023,
+            "name": "Militant Celestial",
+            "type_name": "ChallengeTypeBoss",
+            "start_time": 1798426800,
+            "end_time": 1802055600,
+            "rewards": [
+              {
+                "id": 1,
+                "name": "Stellar Jade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+                "rarity": "5",
+                "amount": 900
+              },
+              {
+                "id": 262,
+                "name": "Jade Feather",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
+                "rarity": "5",
+                "amount": 600
+              },
+              {
+                "id": 213,
+                "name": "Traveler's Guide",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 223,
+                "name": "Refined Aether",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
+                "rarity": "4",
+                "amount": 12
+              },
+              {
+                "id": 233,
+                "name": "Lost Crystal",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 261,
+                "name": "Lucent Afterglow",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
+                "rarity": "4",
+                "amount": 96
+              },
+              {
+                "id": 2,
+                "name": "Credit",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
+                "rarity": "3",
+                "amount": 360000
+              }
+            ],
+            "special_reward": {
+              "id": 1,
+              "name": "Stellar Jade",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+              "rarity": "5",
+              "amount": 900
+            }
+          },
+          {
+            "id": 2029,
+            "name": "Painted Mortal Realm",
+            "type_name": "ChallengeTypeStory",
+            "start_time": 1799636400,
+            "end_time": 1803265200,
+            "rewards": [
+              {
+                "id": 1,
+                "name": "Stellar Jade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+                "rarity": "5",
+                "amount": 900
+              },
+              {
+                "id": 262,
+                "name": "Jade Feather",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
+                "rarity": "5",
+                "amount": 600
+              },
+              {
+                "id": 213,
+                "name": "Traveler's Guide",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 223,
+                "name": "Refined Aether",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
+                "rarity": "4",
+                "amount": 12
+              },
+              {
+                "id": 233,
+                "name": "Lost Crystal",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 261,
+                "name": "Lucent Afterglow",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
+                "rarity": "4",
+                "amount": 96
+              },
+              {
+                "id": 2,
+                "name": "Credit",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
+                "rarity": "3",
+                "amount": 360000
+              }
+            ],
+            "special_reward": {
+              "id": 1,
+              "name": "Stellar Jade",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+              "rarity": "5",
+              "amount": 900
+            }
+          },
+          {
+            "id": 1038,
+            "name": "Lotus of Afterlife",
+            "type_name": "ChallengeTypeChasm",
+            "start_time": 1800846000,
+            "end_time": 1804474800,
+            "rewards": [
+              {
+                "id": 1,
+                "name": "Stellar Jade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+                "rarity": "5",
+                "amount": 900
+              },
+              {
+                "id": 262,
+                "name": "Jade Feather",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
+                "rarity": "5",
+                "amount": 600
+              },
+              {
+                "id": 213,
+                "name": "Traveler's Guide",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 223,
+                "name": "Refined Aether",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
+                "rarity": "4",
+                "amount": 12
+              },
+              {
+                "id": 233,
+                "name": "Lost Crystal",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 261,
+                "name": "Lucent Afterglow",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
+                "rarity": "4",
+                "amount": 96
+              },
+              {
+                "id": 2,
+                "name": "Credit",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
+                "rarity": "3",
+                "amount": 360000
+              }
+            ],
+            "special_reward": {
+              "id": 1,
+              "name": "Stellar Jade",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
               "rarity": "5",
               "amount": 900
             }
@@ -469,78 +898,22 @@
     "activity": {
       "status": "ok",
       "source": "https://starrailassistant.top/api/v1/activity/sr-en-US.json",
-      "checkedAt": "2026-11-28T02:07:02Z",
-      "lastSuccess": "2026-11-28T02:07:02Z",
+      "checkedAt": "2026-12-23T05:09:10Z",
+      "lastSuccess": "2026-12-23T05:09:10Z",
       "error": null,
       "data": {
-        "version": "4.7",
-        "versionName": "Now, Lay Laughter to All Stars",
-        "startTime": "2026-11-11T11:00:00",
-        "endTime": "2026-12-23T06:00:00",
-        "cover": "",
+        "version": "4.8",
+        "versionName": "Traveler from the Film Reel",
+        "startTime": "2026-12-23T11:00:00",
+        "endTime": "2027-02-01T06:00:00",
+        "cover": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/168353/deb7a437f6f1d3a4e39b1bb33e705f26_4802505932743410605.jpg",
         "activities": [
-          {
-            "name": "Grab Your Opening Gifts",
-            "description": "Let the show begin! Aha brought a ton of great gifts! \"Affinitive Starveil\" lets you pick one Affinitive Eidolon for Acheron, Dan Heng • Imbibitor Lunae, or Jing Yuan; \"Magic Invitation\" grants one of those characters plus upgrade materials to instantly reach Lv. 60; \"Stellar Companions\" grants Golden Companion Spirit ×1; \"Aha Reckons You Need This\" offers Star Rail Special Pass ×20 through cumulative check-in; plus the outfit \"Yellow-Purple Style,\" headwear \"Elation Proxy,\" and the custom Relic item \"Asat Pramad's Gift.\" Requirement: Trailblaze Level ≥ 4.",
-            "startTime": "2026-11-11T11:00:00",
-            "endTime": "2026-12-23T05:59:59",
-            "cover": ""
-          },
-          {
-            "name": "The Fluffy Movie: Overheated",
-            "description": "Leave Fluffy Across the Blue unfinished? Sorry, but the greatest and most responsible comic artist, Blurry_QR_Colt, could never do such a thing. In fact, she's even going to draw a gourmet story version! She has left behind an inheritance waiting to be claimed. To get your hands on it, you'll have to first finish this masterpiece. However, \"drawing\" comics isn't as simple as you think... Requirement: Trailblaze Level ≥ 21.",
-            "startTime": "2026-11-11T11:00:00",
-            "endTime": "2026-12-23T03:59:59",
-            "cover": ""
-          },
-          {
-            "name": "Interastral Peace Gala: Road to Fame",
-            "description": "Want to become the star of the show? Step onto the stage, take down your rivals, and win cheers and applause with your brilliance! Requirement: Trailblaze Level ≥ 21.",
-            "startTime": "2026-11-11T11:00:00",
-            "endTime": "2026-12-23T03:59:59",
-            "cover": ""
-          },
-          {
-            "name": "Relic Recon",
-            "description": "A mysterious collection vault in the Herta Space Station has opened its doors to you, filled with countless chests containing wondrous items. If you could get your hands on a special access card... Requirement: Trailblaze Level ≥ 21.",
-            "startTime": "2026-11-11T11:00:00",
-            "endTime": "2026-12-23T03:59:59",
-            "cover": ""
-          },
-          {
-            "name": "Anomaly Arbitration: Hidden Stage",
-            "description": "High-difficulty challenge gameplay updated with the version, rewarding Lone Stardust, Interference Keys, Self-Modeling Resin, and limited-time avatar frames.",
-            "startTime": "2026-11-11T11:00:00",
-            "endTime": "2026-12-23T05:59:59",
-            "cover": "https://i0.hdslb.com/bfs/new_dyn/0869ac215b041b4bbab8197c9c44cef71340190821.jpg"
-          },
-          {
-            "name": "Apocalyptic Shadow: Dominance of Oblivion",
-            "description": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispel control debuffs for all ally targets, advance their actions, and make Aha immediately gain an extra turn (this turn counts as a fixed 10 Punchline). Increases Ultimate DMG taken by all enemy targets by 25% and Elation DMG by 15%.",
-            "startTime": "2026-10-05T04:00:00",
-            "endTime": "2026-11-16T03:59:59",
-            "cover": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
-          },
           {
             "name": "Apocalyptic Shadow: Navigator's Netherveil",
             "description": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispel control debuffs for all ally targets and activate their Ultimates. Increases Skill DMG taken by all enemy targets by 25% and increases Elation DMG by 15%.",
             "startTime": "2026-11-16T04:00:00",
             "endTime": "2026-12-28T03:59:59",
             "cover": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
-          },
-          {
-            "name": "Pure Fiction: Imagined Words",
-            "description": "When an ally target applies a debuff to an enemy target, allies additionally accumulate 1 Grit Value. This effect can trigger up to 10 times per enemy target.",
-            "startTime": "2026-10-19T04:00:00",
-            "endTime": "2026-11-30T03:59:59",
-            "cover": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
-          },
-          {
-            "name": "Planar Fissure",
-            "description": "During the Planar Fissure event, obtain double rewards when claiming Immersion Rewards in the Simulated Universe or performing Ornament Extraction.",
-            "startTime": "2026-11-23T04:00:00",
-            "endTime": "2026-12-07T03:59:59",
-            "cover": "https://i0.hdslb.com/bfs/new_dyn/234306c260be1c80654431efe81c6ce81340190821.png"
           },
           {
             "name": "Pure Fiction: Fiction Made Truth",
@@ -550,17 +923,73 @@
             "cover": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
           },
           {
-            "name": "Memory of Chaos: Survival of the Fittest",
-            "description": "Allies gain 5 Punchline when using their Ultimate. At the start of each Cycle, make Aha immediately gain an extra turn that counts as a fixed 20 Punchline and does not consume Punchline.",
-            "startTime": "2026-11-02T04:00:00",
-            "endTime": "2026-12-14T03:59:59",
-            "cover": ""
-          },
-          {
             "name": "Memory of Chaos: Echo of Darkness",
             "description": "Increases Basic ATK DMG dealt by all ally targets by 50%. After an ally character uses their Basic ATK, adds 1 Hit Per Action to \"Memory Turbulence,\" up to a maximum of 15 hits. At the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to a random enemy target with each Hit Per Action.",
             "startTime": "2026-12-14T04:00:00",
             "endTime": "2027-01-25T03:59:59",
+            "cover": ""
+          },
+          {
+            "name": "Intersecting Melodies",
+            "description": "During the event, Trailblazers can log in to the game to claim the limited 5-star collaboration character Astra Yao (Harmony: Quantum) ×1 and materials to build her to Lv. 60.",
+            "startTime": "2026-12-23T11:00:00",
+            "endTime": "2027-04-26T06:00:00",
+            "cover": ""
+          },
+          {
+            "name": "Gift of Odyssey",
+            "description": "Log in every day during the event to obtain check-in rewards. Trailblazers can claim Star Rail Special Pass ×10 and the collaboration pet \"Eous\" after checking in for 7 days!",
+            "startTime": "2026-12-23T11:00:00",
+            "endTime": "2027-01-31T03:59:59",
+            "cover": ""
+          },
+          {
+            "name": "\"En-nah\" Arcadia Symphony!",
+            "description": "Accept a commission from Astra Yao, command the Bangboo to fight out-of-control wispae, and find lost friends! The collaboration event will unfold as the story progresses in the Trailblaze Continuance \"Planarcadia Reverie.\"",
+            "startTime": "2026-12-23T11:00:00",
+            "endTime": "2027-02-01T03:59:59",
+            "cover": ""
+          },
+          {
+            "name": "Anomaly Arbitration: Glee and Gloom",
+            "description": "Anomaly Arbitration's high-difficulty game mode will be updated with the coming version, and players can play it to earn rewards including Lone Stardust, Interference Keys, Self-Modeling Resin, and limited-time avatar frames. This Period's Theme: \"Anomaly Arbitration: Glee and Gloom\".",
+            "startTime": "2026-12-23T11:00:00",
+            "endTime": "2027-02-01T05:59:59",
+            "cover": "https://i0.hdslb.com/bfs/new_dyn/0869ac215b041b4bbab8197c9c44cef71340190821.jpg"
+          },
+          {
+            "name": "Apocalyptic Shadow: Militant Celestial",
+            "description": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispel control debuffs for all ally targets and advance their actions. Basic ATK DMG taken by all enemy targets increases by 25% and Elation DMG increases by 15%.",
+            "startTime": "2026-12-28T04:00:00",
+            "endTime": "2027-02-08T03:59:59",
+            "cover": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
+          },
+          {
+            "name": "Pure Fiction: Painted Mortal Realm",
+            "description": "After allies use Basic ATK or Ultimate to attack enemy targets, every enemy target hit additionally accumulates 3 Grit Value for allies.",
+            "startTime": "2027-01-11T04:00:00",
+            "endTime": "2027-02-22T03:59:59",
+            "cover": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
+          },
+          {
+            "name": "Containment Starts With a Roll",
+            "description": "Numerous items have vanished from the ASC Center, and the culprit is actually an ordinary-looking cardboard box? Rely on your masterful dice skills to complete the containment assignment!",
+            "startTime": "2027-01-13T12:00:00",
+            "endTime": "2027-02-01T03:59:59",
+            "cover": ""
+          },
+          {
+            "name": "Ready to Move Out",
+            "description": "The door to a new world slowly opens... Challenge designated stages for a limited time to get early access to some Version 5.0 Relics and character building materials. Gear up to face the challenges ahead. You can also claim an extra Trailblaze Power ×120 daily!",
+            "startTime": "2027-01-20T20:30:00",
+            "endTime": "2027-02-01T03:59:59",
+            "cover": ""
+          },
+          {
+            "name": "Memory of Chaos: Lotus of Afterlife",
+            "description": "When enemy targets are Weakness Broken, adds 1 hit to Memory Turbulence's Hits Per Action. If the target is an Elite enemy or higher, then additionally adds 1 hit, stacking up to 15 hits. At the start of every Cycle, every Memory Turbulence hit will deal a set amount of DMG to a random enemy target 1 time.",
+            "startTime": "2027-01-25T04:00:00",
+            "endTime": "2027-03-08T03:59:59",
             "cover": ""
           }
         ]
@@ -569,8 +998,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-23T00:00:14Z",
-      "lastSuccess": "2026-12-23T00:00:14Z",
+      "checkedAt": "2026-12-23T05:09:13Z",
+      "lastSuccess": "2026-12-23T05:09:13Z",
       "error": null,
       "data": [
         {
@@ -709,6 +1138,24 @@
           "type": "notice"
         },
         {
+          "id": "47913275",
+          "title": "My Recommended Cosmic Tour 🎡",
+          "description": "Ellen & Astra Yao both on rate-up! Honkai: Star Rail × Zenless Zone Zero Collaboration in Progress✨ You're hosting the two of them in Planarcadia. What would you recommend they check out? Experience the Bullet Wyrm Express, check out Star Rail FEST, or take a tour around Graphia Academy... Leave a comment under this post or under the topic",
+          "created_at": 1797995707,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/1b730e4031c35a97cc9d52b565ab69eb_3539830678455078753.png",
+          "url": "https://www.hoyolab.com/article/47913275",
+          "type": "event"
+        },
+        {
+          "id": "47912836",
+          "title": "[Stellar Jade Rewards] Take Part in the Discussions for the Honkai: Star Rail × Zenless Zone Zero Collaboration and Win Stellar Jades",
+          "description": "Greetings, Trailblazers! The Honkai: Star Rail × Zenless Zone Zero collaboration has officially begun! Log in to the game to claim the limited 5-star character Astra Yao! The collaboration event, \"En-nah\" Arcadia Symphony!, is now live! Come join Ellen and Astra Yao in performing a crossover ensemble piece! Participate in the event to get a guaranteed Personal Homepage Background and Avatar Frame, and have a chance to win Stellar Jade Rewards!",
+          "created_at": 1797991207,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/fbe160f562c14646253e81a76819f592_105949520772849759.png",
+          "url": "https://www.hoyolab.com/article/47912836",
+          "type": "event"
+        },
+        {
           "id": "47580005",
           "title": "Honkai: Star Rail HoYoFair 2026 Special Fan Art Program \"Red Velvet Friday\"",
           "description": "Remember that indescribable feeling you get when the lights begin to dim? Somehow, you feel good in a place like this. Red Velvet Market, we see the goods in you. Don't forget to redeem your HoYoFair special code before 2026/12/17!",
@@ -790,31 +1237,13 @@
           "type": "event"
         },
         {
-          "id": "46451354",
-          "title": "[Stellar Jade Reward] Take Part in the Discussions for Robin • Summeretto's Debut and Win Stellar Jades",
-          "description": "Greetings, Trailblazers! Following the lingering echoes of memory, embracing the unexpected along the way, seeking inspiration for a melodic variation— What kind of unique inspiration will the Trailblazer bring to Robin's new song? Participate in the event to get a guaranteed Personal Homepage Background and Avatar Frame, and have a chance to win Stellar Jade Rewards!",
-          "created_at": 1787716807,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/08/26/ede0d21450537f8c4065df35929595af_5152564563725003269.png",
-          "url": "https://www.hoyolab.com/article/46451354",
-          "type": "event"
-        },
-        {
-          "id": "46286874",
-          "title": "Event with Rewards — Join Our V4.5 Preview Discussion! What Are You Looking Forward to in V4.5?",
-          "description": "Greetings, Trailblazers! The Version 4.5 preview stream has concluded. What are you looking forward to in the new version? Participate in the 4.5 Version Preview live discussion, and get a guaranteed personal homepage background!",
-          "created_at": 1786708806,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/08/13/13dd0be6b567b098132a6f0f544f490c_458308834019940728.png",
-          "url": "https://www.hoyolab.com/article/46286874",
-          "type": "event"
-        },
-        {
-          "id": "45978005",
-          "title": "Take on the challenge of infiltrating Gilgamesh's treasury with Rin",
-          "description": "Rin Tohsaka & Gilgamesh Simultaneous Rate-Up! Honkai: Star Rail × Fate[UBW] Collab in Progress💥 Team up with Rin and steal some treasures from Gilgamesh's treasury 💎 Stealth, disguise, or a frontal assault? What kind of strategy will you choose? Leave a comment on this post or share your strategy under the topic",
-          "created_at": 1784865906,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/07/23/e505230909b1b20e9a307069ff09f820_4582119469163907002.png",
-          "url": "https://www.hoyolab.com/article/45978005",
-          "type": "event"
+          "id": "47913650",
+          "title": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+          "description": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival...",
+          "created_at": 1797998406,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+          "url": "https://www.hoyolab.com/article/47913650",
+          "type": "info"
         },
         {
           "id": "47903289",
@@ -940,15 +1369,6 @@
           "created_at": 1796994907,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/9e5c7c1994a2bcde4fba74f01a66c80e_2611358806050966692.png",
           "url": "https://www.hoyolab.com/article/47759282",
-          "type": "info"
-        },
-        {
-          "id": "47759133",
-          "title": "Innominate Negative | Firefly",
-          "description": "The girl who flies to the flames will once again ignite the long night. Welcome to Terra Innominata.",
-          "created_at": 1796994307,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/ed69b04e9bfd060231821253ee74ca99_6968609402833442418.png",
-          "url": "https://www.hoyolab.com/article/47759133",
           "type": "info"
         }
       ]
