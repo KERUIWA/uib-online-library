@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:56:00Z",
+  "updatedAt": "2026-12-24T11:03:43Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -998,8 +998,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-24T03:56:00Z",
-      "lastSuccess": "2026-12-24T03:56:00Z",
+      "checkedAt": "2026-12-24T11:03:43Z",
+      "lastSuccess": "2026-12-24T11:03:43Z",
       "error": null,
       "data": [
         {
@@ -1138,6 +1138,15 @@
           "type": "notice"
         },
         {
+          "id": "47927320",
+          "title": "Holiday Blessing Relay: Share Warmth in the Comments and Win Prizes with Greeting Cards",
+          "description": "The holiday bells are about to ring. Who do you want to send a blessing to this winter, and what kind of wish do you want to make? Ellen has prepared the first holiday blessing. Receive it, then pass your blessing on to the next Trailblazer and let the warmth spread through the comments! You can also make a holiday greeting card to send your blessing to a favorite character or yourself. Join the holiday blessing relay or submit your greeting card for a chance to win Stellar Jades or gift cards! Event Period",
+          "created_at": 1798084809,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/0394b04be5747a0b300a1f98da40a25d_1845744579954696078.png",
+          "url": "https://www.hoyolab.com/article/47927320",
+          "type": "event"
+        },
+        {
           "id": "47913275",
           "title": "My Recommended Cosmic Tour 🎡",
           "description": "Ellen & Astra Yao both on rate-up! Honkai: Star Rail × Zenless Zone Zero Collaboration in Progress✨ You're hosting the two of them in Planarcadia. What would you recommend they check out? Experience the Bullet Wyrm Express, check out Star Rail FEST, or take a tour around Graphia Academy... Leave a comment under this post or under the topic",
@@ -1235,6 +1244,24 @@
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/08/27/83c795c31b586c9e72e6973322b0a6c0_6492803804058090789.png",
           "url": "https://www.hoyolab.com/article/46508058",
           "type": "event"
+        },
+        {
+          "id": "47929156",
+          "title": "[Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event!",
+          "description": "It's time to shine a spotlight on the Honkai: Star Rail × Zenless Zone Zero Collaboration! Create original art, memes, or discussions focused on the Honkai: Star Rail × Zenless Zone Zero Collaboration and post them on our subreddit for a chance to win gift cards worth up to $50! Join Now:",
+          "created_at": 1798099202,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/21/3e1286c4e2398874bf0c2b4080f498f9_6476015781092971938.jpg",
+          "url": "https://www.hoyolab.com/article/47929156",
+          "type": "info"
+        },
+        {
+          "id": "47928233",
+          "title": "Astral Theater Vol. 4 Event Music OST Officially Released",
+          "description": "Hello, Trailblazers! Honkai: Star Rail's new event music album, Astral Theater Vol. 4, has officially launched! The album includes 31 original tracks created by the HOYO-MiX music team for Honkai: Star Rail.",
+          "created_at": 1798092007,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/23/77f14886557551e9a3061a4b820b43e7_8113025741550263571.jpg",
+          "url": "https://www.hoyolab.com/article/47928233",
+          "type": "info"
         },
         {
           "id": "47926825",
@@ -1351,24 +1378,6 @@
           "created_at": 1797307206,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/9b2c73df9252d4064cbae4ef1e69a884_1335580614260300441.jpg",
           "url": "https://www.hoyolab.com/article/47798917",
-          "type": "info"
-        },
-        {
-          "id": "47788144",
-          "title": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
-          "description": "A brand-new volume of the Developer Radio is here~ Come check out all the latest updates!",
-          "created_at": 1797220806,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f997abeae52ced332b1defb2918_1835520096299131825.jpg",
-          "url": "https://www.hoyolab.com/article/47788144",
-          "type": "info"
-        },
-        {
-          "id": "47767188",
-          "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
-          "description": "\"We chose our own destiny, not the other way around.\" A fateless one, a nameless land. A choice divides the path into light and shadow. Go against the river of time! The Trailblaze and the Finality are bound to converge... Will this journey lead us starward, or endward?",
-          "created_at": 1797055204,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/a03ffa1a7f4208273ba4a2810f4e307f_5291231186965182766.png",
-          "url": "https://www.hoyolab.com/article/47767188",
           "type": "info"
         }
       ]
