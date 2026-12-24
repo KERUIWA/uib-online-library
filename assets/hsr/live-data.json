@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T12:49:24Z",
+  "updatedAt": "2026-12-24T03:56:00Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -998,8 +998,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-23T12:49:24Z",
-      "lastSuccess": "2026-12-23T12:49:24Z",
+      "checkedAt": "2026-12-24T03:56:00Z",
+      "lastSuccess": "2026-12-24T03:56:00Z",
       "error": null,
       "data": [
         {
@@ -1237,6 +1237,15 @@
           "type": "event"
         },
         {
+          "id": "47926825",
+          "title": "Welcome to Astropolis | Anomaly Containment Guidelines",
+          "description": "By reading this notice, you acknowledge the physical existence of the ASC Center. Do not discuss the contents of this document in unauthorized sectors. For the sake of your █/█ stability and physical integrity, strictly adhere to █/█/█/█. Anyone who fails to comply will be considered as a \"volunteer for containment testing.\" We wish you a safe day at the ASC Center. ✧ All rights reserved by Furbobo Weekly ✧ ✧ Any Similarities? Blame Aha ✧",
+          "created_at": 1798081204,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/099f0116b8f8cef2b73fd8e68499ad1c_6449759499682400642.jpg",
+          "url": "https://www.hoyolab.com/article/47926825",
+          "type": "info"
+        },
+        {
           "id": "47915375",
           "title": "Project Astro-Warp Beta Sign-Up Reminder",
           "description": "The Honkai: Star Rail Project Astro-Warp is about to begin a new round of small-scale full-wipe confidential beta testing. Trailblazers who have successfully signed up before 2026/12/28 09:59 (UTC+8) have a chance to be selected for this round of testing.",
@@ -1360,15 +1369,6 @@
           "created_at": 1797055204,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/a03ffa1a7f4208273ba4a2810f4e307f_5291231186965182766.png",
           "url": "https://www.hoyolab.com/article/47767188",
-          "type": "info"
-        },
-        {
-          "id": "47766653",
-          "title": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
-          "description": "\"I've got quite a few titles to my name: 'Captain,' 'Watchmaker,' 'Governor of Trailhead Harbor'... But if you must ask who I really am, well, seeing as Terra Innominata, this universe, is brimming with wayfarers cast adrift from their homelands, you might just call me 'Hearthlorn.'\"",
-          "created_at": 1797051606,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/db42ef81da9b9f0ab014d09ec568083a_3820736633719163803.png",
-          "url": "https://www.hoyolab.com/article/47766653",
           "type": "info"
         }
       ]
