@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T11:03:43Z",
+  "updatedAt": "2026-12-24T18:00:04Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -998,8 +998,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-24T11:03:43Z",
-      "lastSuccess": "2026-12-24T11:03:43Z",
+      "checkedAt": "2026-12-24T18:00:04Z",
+      "lastSuccess": "2026-12-24T18:00:04Z",
       "error": null,
       "data": [
         {
@@ -1246,6 +1246,15 @@
           "type": "event"
         },
         {
+          "id": "47933869",
+          "title": "Stellar Photography | \"Please accept my invitation to take the stage.\"",
+          "description": "To my old friend, The stage of hope and laughter is all set. Please accept my invitation to take the stage. The magic tricks we pulled off together were always flawless. Now, just what kind of surprise will you bring today? I'm looking forward to it~ Aha",
+          "created_at": 1798128006,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/3a1f4a6b71f88bf9caba1ac05e71103b_8954229763107080294.jpg",
+          "url": "https://www.hoyolab.com/article/47933869",
+          "type": "info"
+        },
+        {
           "id": "47929156",
           "title": "[Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event!",
           "description": "It's time to shine a spotlight on the Honkai: Star Rail × Zenless Zone Zero Collaboration! Create original art, memes, or discussions focused on the Honkai: Star Rail × Zenless Zone Zero Collaboration and post them on our subreddit for a chance to win gift cards worth up to $50! Join Now:",
@@ -1369,15 +1378,6 @@
           "created_at": 1797390011,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/5414cab1bf5ae0e322b118142dfd81eb_6245175744182520197.jpg",
           "url": "https://www.hoyolab.com/article/47809826",
-          "type": "info"
-        },
-        {
-          "id": "47798917",
-          "title": "\"They'll find me, and this... behind me.\"",
-          "description": "Let the Finality lend you THEIR vision for half a minute...",
-          "created_at": 1797307206,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/9b2c73df9252d4064cbae4ef1e69a884_1335580614260300441.jpg",
-          "url": "https://www.hoyolab.com/article/47798917",
           "type": "info"
         }
       ]
