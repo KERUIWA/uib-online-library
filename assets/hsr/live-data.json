@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T18:00:04Z",
+  "updatedAt": "2026-12-25T09:39:40Z",
   "feeds": {
     "calendar": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/calendar?lang=en-us",
-      "checkedAt": "2026-12-23T05:09:09Z",
-      "lastSuccess": "2026-12-23T05:09:09Z",
+      "checkedAt": "2026-12-25T09:39:37Z",
+      "lastSuccess": "2026-12-25T09:39:37Z",
       "error": null,
       "data": {
         "events": [
@@ -472,6 +472,71 @@
         ],
         "challenges": [
           {
+            "id": 3022,
+            "name": "Navigator's Netherveil",
+            "type_name": "ChallengeTypeBoss",
+            "start_time": 1794798000,
+            "end_time": 1798426800,
+            "rewards": [
+              {
+                "id": 1,
+                "name": "Stellar Jade",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+                "rarity": "5",
+                "amount": 900
+              },
+              {
+                "id": 262,
+                "name": "Jade Feather",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
+                "rarity": "5",
+                "amount": 600
+              },
+              {
+                "id": 213,
+                "name": "Traveler's Guide",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 223,
+                "name": "Refined Aether",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
+                "rarity": "4",
+                "amount": 12
+              },
+              {
+                "id": 233,
+                "name": "Lost Crystal",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
+                "rarity": "4",
+                "amount": 24
+              },
+              {
+                "id": 261,
+                "name": "Lucent Afterglow",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
+                "rarity": "4",
+                "amount": 96
+              },
+              {
+                "id": 2,
+                "name": "Credit",
+                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
+                "rarity": "3",
+                "amount": 360000
+              }
+            ],
+            "special_reward": {
+              "id": 1,
+              "name": "Stellar Jade",
+              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
+              "rarity": "5",
+              "amount": 900
+            }
+          },
+          {
             "id": 12,
             "name": "Glee and Gloom",
             "type_name": "ChallengeTypePeak",
@@ -573,71 +638,6 @@
             "type_name": "ChallengeTypeStory",
             "start_time": 1796007600,
             "end_time": 1799636400,
-            "rewards": [
-              {
-                "id": 1,
-                "name": "Stellar Jade",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
-                "rarity": "5",
-                "amount": 900
-              },
-              {
-                "id": 262,
-                "name": "Jade Feather",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ffaa4e0ef850292c49a381876a3b7058.png",
-                "rarity": "5",
-                "amount": 600
-              },
-              {
-                "id": 213,
-                "name": "Traveler's Guide",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/be944d938adab2756963e7b67d805cb7.png",
-                "rarity": "4",
-                "amount": 24
-              },
-              {
-                "id": 223,
-                "name": "Refined Aether",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3258bf4af52020baea079a0d012e5448.png",
-                "rarity": "4",
-                "amount": 12
-              },
-              {
-                "id": 233,
-                "name": "Lost Crystal",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/87794003ddb79b4c7ae2857ebb0730dc.png",
-                "rarity": "4",
-                "amount": 24
-              },
-              {
-                "id": 261,
-                "name": "Lucent Afterglow",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f69b103b2b43aff5d607ca378829ccde.png",
-                "rarity": "4",
-                "amount": 96
-              },
-              {
-                "id": 2,
-                "name": "Credit",
-                "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/30fe7c78ac6a7f63a2331b9dad36979c.png",
-                "rarity": "3",
-                "amount": 360000
-              }
-            ],
-            "special_reward": {
-              "id": 1,
-              "name": "Stellar Jade",
-              "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b3cecb7323490b07c51073ca869f66b.png",
-              "rarity": "5",
-              "amount": 900
-            }
-          },
-          {
-            "id": 3022,
-            "name": "Navigator's Netherveil",
-            "type_name": "ChallengeTypeBoss",
-            "start_time": 1794798000,
-            "end_time": 1798426800,
             "rewards": [
               {
                 "id": 1,
