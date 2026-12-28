@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:57:36Z",
+  "updatedAt": "2026-12-28T19:41:36Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -933,8 +933,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-26T07:55:25Z",
-      "lastSuccess": "2026-12-26T07:55:25Z",
+      "checkedAt": "2026-12-28T19:41:36Z",
+      "lastSuccess": "2026-12-28T19:41:36Z",
       "error": null,
       "data": [
         {
@@ -1181,6 +1181,15 @@
           "type": "event"
         },
         {
+          "id": "47972807",
+          "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
+          "description": "Hello, Trailblazers! Companions from another world have arrived! Character build guides for Ellen and Astra Yao, strategy considerations for the Treasures Lightward gameplay, clever combinations for Currency Wars...",
+          "created_at": 1798459204,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/16/dd10877114e3570c9a35c4674399e446_1421527011986495004.jpg",
+          "url": "https://www.hoyolab.com/article/47972807",
+          "type": "info"
+        },
+        {
           "id": "47950055",
           "title": "Trailblaze Memoir | Before Heading to Terra Innominata",
           "description": "\"The conductor hereby announces the navigation meeting's voting results: Everyone voted in favor!\" \"Well, as the acting Navigator, will you do the honors and mark the next destination for the Astral Express?\"",
@@ -1304,15 +1313,6 @@
           "created_at": 1797476411,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/cbb699896e517cbc370b54651412067e_7739095578356968642.jpg",
           "url": "https://www.hoyolab.com/article/47838044",
-          "type": "info"
-        },
-        {
-          "id": "47811354",
-          "title": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
-          "description": "After Keeping Up With Star Rail aired, viewers showed immense interest in Miss Ellen. Hence, an Interastral Peace Entertainment reporter immediately reached out to her for an exclusive interview. \"Hello, Miss Ellen! Thank you for accepting our interview!\" Ellen: Zzz... \"Miss Ellen, could we know where your hometown is?\" Ellen: Zzz... \"Um, excuse me, Miss Ellen... Are you asleep?\" Ellen: Zzz... ※ The stats displayed in the combat demo is for reference only. Please regard the launch version as final.",
-          "created_at": 1797393606,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/16/0/0231cfb04d19fc32e26a4e9ce3e48338_5434377992129981646.jpeg",
-          "url": "https://www.hoyolab.com/article/47811354",
           "type": "info"
         }
       ]
