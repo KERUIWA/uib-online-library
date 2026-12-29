@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T19:41:36Z",
+  "updatedAt": "2026-12-29T10:11:39Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -933,8 +933,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-28T19:41:36Z",
-      "lastSuccess": "2026-12-28T19:41:36Z",
+      "checkedAt": "2026-12-29T10:11:39Z",
+      "lastSuccess": "2026-12-29T10:11:39Z",
       "error": null,
       "data": [
         {
@@ -1181,6 +1181,15 @@
           "type": "event"
         },
         {
+          "id": "47979386",
+          "title": "Pom-Pom Gallery: Phone Wallpapers",
+          "description": "After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them...",
+          "created_at": 1798516807,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
+          "url": "https://www.hoyolab.com/article/47979386",
+          "type": "info"
+        },
+        {
           "id": "47972807",
           "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
           "description": "Hello, Trailblazers! Companions from another world have arrived! Character build guides for Ellen and Astra Yao, strategy considerations for the Treasures Lightward gameplay, clever combinations for Currency Wars...",
@@ -1304,15 +1313,6 @@
           "created_at": 1797480003,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/17/0/3563bfce4e8eaa579ce74ba4ddc2df1e_6529997423280846410.jpeg",
           "url": "https://www.hoyolab.com/article/47838673",
-          "type": "info"
-        },
-        {
-          "id": "47838044",
-          "title": "Character Preview | Astra Yao",
-          "description": "Hello, Trailblazers~ Today, we're bringing you a preview of the character Astra Yao (Harmony: Quantum) and the Light Cone \"Shine Bright Like Her (Harmony)\"!",
-          "created_at": 1797476411,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/cbb699896e517cbc370b54651412067e_7739095578356968642.jpg",
-          "url": "https://www.hoyolab.com/article/47838044",
           "type": "info"
         }
       ]
