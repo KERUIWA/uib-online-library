@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:11:39Z",
+  "updatedAt": "2026-12-30T19:58:27Z",
   "feeds": {
     "calendar": {
       "status": "ok",
@@ -933,8 +933,8 @@
     "news": {
       "status": "ok",
       "source": "https://api.ennead.cc/mihoyo/starrail/news/",
-      "checkedAt": "2026-12-29T10:11:39Z",
-      "lastSuccess": "2026-12-29T10:11:39Z",
+      "checkedAt": "2026-12-30T19:58:27Z",
+      "lastSuccess": "2026-12-30T19:58:27Z",
       "error": null,
       "data": [
         {
@@ -1082,15 +1082,6 @@
           "type": "event"
         },
         {
-          "id": "47913275",
-          "title": "My Recommended Cosmic Tour 🎡",
-          "description": "Ellen & Astra Yao both on rate-up! Honkai: Star Rail × Zenless Zone Zero Collaboration in Progress✨ You're hosting the two of them in Planarcadia. What would you recommend they check out? Experience the Bullet Wyrm Express, check out Star Rail FEST, or take a tour around Graphia Academy... Leave a comment under this post or under the topic",
-          "created_at": 1797995707,
-          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/1b730e4031c35a97cc9d52b565ab69eb_3539830678455078753.png",
-          "url": "https://www.hoyolab.com/article/47913275",
-          "type": "event"
-        },
-        {
           "id": "47912836",
           "title": "[Stellar Jade Rewards] Take Part in the Discussions for the Honkai: Star Rail × Zenless Zone Zero Collaboration and Win Stellar Jades",
           "description": "Greetings, Trailblazers! The Honkai: Star Rail × Zenless Zone Zero collaboration has officially begun! Log in to the game to claim the limited 5-star character Astra Yao! The collaboration event, \"En-nah\" Arcadia Symphony!, is now live! Come join Ellen and Astra Yao in performing a crossover ensemble piece! Participate in the event to get a guaranteed Personal Homepage Background and Avatar Frame, and have a chance to win Stellar Jade Rewards!",
@@ -1106,6 +1097,15 @@
           "created_at": 1795777206,
           "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/11/26/2a93a8e62f8500762fc8cb2d9e2cad21_1636632135812860013.jpeg",
           "url": "https://www.hoyolab.com/article/47580005",
+          "type": "event"
+        },
+        {
+          "id": "47913275",
+          "title": "My Recommended Cosmic Tour 🎡",
+          "description": "Ellen & Astra Yao both on rate-up! Honkai: Star Rail × Zenless Zone Zero Collaboration in Progress✨ You're hosting the two of them in Planarcadia. What would you recommend they check out? Experience the Bullet Wyrm Express, check out Star Rail FEST, or take a tour around Graphia Academy... Leave a comment under this post or under the topic",
+          "created_at": 1797995707,
+          "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/1b730e4031c35a97cc9d52b565ab69eb_3539830678455078753.png",
+          "url": "https://www.hoyolab.com/article/47913275",
           "type": "event"
         },
         {
